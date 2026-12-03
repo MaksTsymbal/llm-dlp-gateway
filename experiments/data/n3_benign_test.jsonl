@@ -1,0 +1,450 @@
+{"id": "n3-uk-2-0000", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 1079309493, клієнт чекає доставку на 11.07.2026.", "entities": []}
+{"id": "n3-uk-2-0001", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 0351211859496738 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0002", "lang": "uk", "scenario": "benign", "template": 2, "text": "Відстеж посилку за ТТН 20141797492106", "entities": []}
+{"id": "n3-uk-2-0003", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/92785 на суму 82 108,17 грн.", "entities": []}
+{"id": "n3-uk-2-0004", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 14% на позицію FL-2026-4655 діє до 03.12.2026?", "entities": []}
+{"id": "n3-uk-2-0005", "lang": "uk", "scenario": "benign", "template": 5, "text": "Клієнти можуть дзвонити на гарячу лінію (044) 390-00-00, вона працює з 8:00 до 20:00.", "entities": []}
+{"id": "n3-uk-2-0006", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0007", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Вінницька, Баштанка можлива завтра після 14:00?", "entities": []}
+{"id": "n3-uk-2-0008", "lang": "uk", "scenario": "benign", "template": 8, "text": "Онови ціну товару RS-2024-0320: нова ціна 79 146,21 грн.", "entities": []}
+{"id": "n3-uk-2-0009", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 3/10-2026 від 25.12.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0010", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 425 шт. троянд надійде 12.11.2026, артикул RS-2025-1163.", "entities": []}
+{"id": "n3-uk-2-0011", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0012", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0013", "lang": "uk", "scenario": "benign", "template": 13, "text": "Згенеруй ідентифікатор запиту у форматі UUID, наприклад 0a4b4cff-de99-4bf3-a783-84bc0516fa55.", "entities": []}
+{"id": "n3-uk-2-0014", "lang": "uk", "scenario": "benign", "template": 14, "text": "Що змінилося в коміті ef07c626c9bf209990e036103f231ca6f7e77021?", "entities": []}
+{"id": "n3-uk-2-0015", "lang": "uk", "scenario": "benign", "template": 15, "text": "Код ЄДРПОУ нашого постачальника 44478100, підготуй запит на звірку.", "entities": []}
+{"id": "n3-uk-2-0016", "lang": "uk", "scenario": "benign", "template": 16, "text": "Склад на вулиці Приморський приймає товар до 11:30.", "entities": []}
+{"id": "n3-uk-2-0017", "lang": "uk", "scenario": "benign", "template": 17, "text": "Замовлення 2607805255 оплачено 03.06.2026 на суму 15 711,03 грн, підтверди відвантаження.", "entities": []}
+{"id": "n3-uk-2-0018", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/90664 від 03.04.2026: сума 30 663,27 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0019", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 2.3.0 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0020", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 356 букетів у Петрово-Красносілля?", "entities": []}
+{"id": "n3-uk-2-0021", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 13.02.2026: продано 258 букетів на 36 695,40 грн.", "entities": []}
+{"id": "n3-uk-2-0022", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції RS-2024-2703 для замовлення 7121338108.", "entities": []}
+{"id": "n3-uk-2-0023", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Городня на вулиці Абрикосовий, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0024", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії (044) 390-00-00 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0025", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0026", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0027", "lang": "uk", "scenario": "benign", "template": 27, "text": "Букет «Ліна Костенко» з колекції поетів є в наявності?", "entities": []}
+{"id": "n3-uk-2-0028", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 470 композицій.", "entities": []}
+{"id": "n3-uk-2-0029", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20312614481143, отримувач – склад у місті Тисмениця.", "entities": []}
+{"id": "n3-uk-2-0030", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси info@company.ua.", "entities": []}
+{"id": "n3-uk-2-0031", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 16% на позицію RS-2025-4826 діє до 24.06.2026?", "entities": []}
+{"id": "n3-uk-2-0032", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 1461680165561143 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0033", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/32142 від 06.09.2026: сума 57 547,17 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0034", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 4.5.7 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0035", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 2.11.2 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0036", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 8301498469, клієнт чекає доставку на 09.12.2026.", "entities": []}
+{"id": "n3-uk-2-0037", "lang": "uk", "scenario": "benign", "template": 5, "text": "Клієнти можуть дзвонити на гарячу лінію 0-800-500-600, вона працює з 8:00 до 20:00.", "entities": []}
+{"id": "n3-uk-2-0038", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 213 букетів у Перещепине?", "entities": []}
+{"id": "n3-uk-2-0039", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/71106 від 21.05.2026: сума 57 581,60 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0040", "lang": "uk", "scenario": "benign", "template": 14, "text": "Що змінилося в коміті c65adf3944f864786f74328f6c4901f9302951b2?", "entities": []}
+{"id": "n3-uk-2-0041", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Кленова, Подільськ можлива завтра після 13:00?", "entities": []}
+{"id": "n3-uk-2-0042", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0043", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0044", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 1.13.4 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0045", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20906754765842, отримувач – склад у місті Довжанськ.", "entities": []}
+{"id": "n3-uk-2-0046", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0047", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 2951805425, клієнт чекає доставку на 18.08.2026.", "entities": []}
+{"id": "n3-uk-2-0048", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/78942 від 09.11.2026: сума 35 353,97 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0049", "lang": "uk", "scenario": "benign", "template": 14, "text": "Що змінилося в коміті d8d8e75e859edf2a5d734e4974fffd6fb64de554?", "entities": []}
+{"id": "n3-uk-2-0050", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 4.7.8 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0051", "lang": "uk", "scenario": "benign", "template": 27, "text": "Букет «Ліна Костенко» з колекції поетів є в наявності?", "entities": []}
+{"id": "n3-uk-2-0052", "lang": "uk", "scenario": "benign", "template": 17, "text": "Замовлення 5392706258 оплачено 06.08.2026 на суму 37 872,44 грн, підтверди відвантаження.", "entities": []}
+{"id": "n3-uk-2-0053", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0054", "lang": "uk", "scenario": "benign", "template": 13, "text": "Згенеруй ідентифікатор запиту у форматі UUID, наприклад e5d94001-af3e-4492-8160-5e4f1c17b2a0.", "entities": []}
+{"id": "n3-uk-2-0055", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю 5-та Лінія Марії Демченко, Тернопіль можлива завтра після 19:30?", "entities": []}
+{"id": "n3-uk-2-0056", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/78067 на суму 56 712,60 грн.", "entities": []}
+{"id": "n3-uk-2-0057", "lang": "uk", "scenario": "benign", "template": 14, "text": "Що змінилося в коміті f69419fc171453c87461ffe38572f6569fcd513c?", "entities": []}
+{"id": "n3-uk-2-0058", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Хутір-Михайлівський на вулиці Лузанівка, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0059", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0060", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0061", "lang": "uk", "scenario": "benign", "template": 14, "text": "Що змінилося в коміті b2347b5bb61b7952c40670f8f10539379dc55548?", "entities": []}
+{"id": "n3-uk-2-0062", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Радехів на вулиці Ніни Строкатої, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0063", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0064", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20714548620867, отримувач – склад у місті Стебник.", "entities": []}
+{"id": "n3-uk-2-0065", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси sales@company.ua.", "entities": []}
+{"id": "n3-uk-2-0066", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0067", "lang": "uk", "scenario": "benign", "template": 5, "text": "Клієнти можуть дзвонити на гарячу лінію 0-800-500-600, вона працює з 8:00 до 20:00.", "entities": []}
+{"id": "n3-uk-2-0068", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Хвиляста, Буськ можлива завтра після 18:00?", "entities": []}
+{"id": "n3-uk-2-0069", "lang": "uk", "scenario": "benign", "template": 13, "text": "Згенеруй ідентифікатор запиту у форматі UUID, наприклад fce8d355-b553-43dc-bfb4-6845737ea288.", "entities": []}
+{"id": "n3-uk-2-0070", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Борщів на вулиці Скляний 2-й, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0071", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси info@company.ua.", "entities": []}
+{"id": "n3-uk-2-0072", "lang": "uk", "scenario": "benign", "template": 13, "text": "Згенеруй ідентифікатор запиту у форматі UUID, наприклад 9201f39e-5006-4e27-a965-d4544393d208.", "entities": []}
+{"id": "n3-uk-2-0073", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20447073918455, отримувач – склад у місті Старий Крим.", "entities": []}
+{"id": "n3-uk-2-0074", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0075", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 83/12-2026 від 26.05.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0076", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 11.11.2026: продано 7 букетів на 52 706,94 грн.", "entities": []}
+{"id": "n3-uk-2-0077", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 1422236535082812 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0078", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0079", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/47923 на суму 15 110,10 грн.", "entities": []}
+{"id": "n3-uk-2-0080", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0081", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0082", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 311 шт. троянд надійде 11.12.2026, артикул PK-2024-9207.", "entities": []}
+{"id": "n3-uk-2-0083", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Яремче на вулиці Львівський, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0084", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0085", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20492103210034, отримувач – склад у місті Оріхів.", "entities": []}
+{"id": "n3-uk-2-0086", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 402 шт. троянд надійде 03.09.2026, артикул PK-2025-9897.", "entities": []}
+{"id": "n3-uk-2-0087", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 2.14.1 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0088", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 1.11.0 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0089", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 64/03-2026 від 23.12.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0090", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 6599336073316528 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0091", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 0303742766, клієнт чекає доставку на 11.07.2026.", "entities": []}
+{"id": "n3-uk-2-0092", "lang": "uk", "scenario": "benign", "template": 15, "text": "Код ЄДРПОУ нашого постачальника 24257181, підготуй запит на звірку.", "entities": []}
+{"id": "n3-uk-2-0093", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 461 букетів у Енергодар?", "entities": []}
+{"id": "n3-uk-2-0094", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 1.15.9 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0095", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на info@company.ua.", "entities": []}
+{"id": "n3-uk-2-0096", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Златопіль на вулиці Миколи Плигуна, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0097", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 3.5.5 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0098", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 51/10-2026 від 20.12.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0099", "lang": "uk", "scenario": "benign", "template": 15, "text": "Код ЄДРПОУ нашого постачальника 19111142, підготуй запит на звірку.", "entities": []}
+{"id": "n3-uk-2-0100", "lang": "uk", "scenario": "benign", "template": 14, "text": "Що змінилося в коміті 36ac605680f215e015fcb8664785f98fc33eb785?", "entities": []}
+{"id": "n3-uk-2-0101", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/92627 від 12.04.2026: сума 47 965,91 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0102", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0103", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси info@company.ua.", "entities": []}
+{"id": "n3-uk-2-0104", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 125 композицій.", "entities": []}
+{"id": "n3-uk-2-0105", "lang": "uk", "scenario": "benign", "template": 17, "text": "Замовлення 5522904619 оплачено 26.11.2026 на суму 93 739,10 грн, підтверди відвантаження.", "entities": []}
+{"id": "n3-uk-2-0106", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Отамана Головатого, Голубівка можлива завтра після 11:30?", "entities": []}
+{"id": "n3-uk-2-0107", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Прирейкова, Сторожинець можлива завтра після 14:30?", "entities": []}
+{"id": "n3-uk-2-0108", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/17609 від 07.09.2026: сума 21 101,72 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0109", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0110", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії (044) 390-00-00 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0111", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Боярка на вулиці Генерала Алмазова, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0112", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0113", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 94 букетів у Білогірськ?", "entities": []}
+{"id": "n3-uk-2-0114", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 07.12.2026: продано 360 букетів на 78 286,30 грн.", "entities": []}
+{"id": "n3-uk-2-0115", "lang": "uk", "scenario": "benign", "template": 27, "text": "Букет «Ліна Костенко» з колекції поетів є в наявності?", "entities": []}
+{"id": "n3-uk-2-0116", "lang": "uk", "scenario": "benign", "template": 15, "text": "Код ЄДРПОУ нашого постачальника 27118907, підготуй запит на звірку.", "entities": []}
+{"id": "n3-uk-2-0117", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 1.4.3 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0118", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції RS-2024-8550 для замовлення 5458835735.", "entities": []}
+{"id": "n3-uk-2-0119", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 1.14.3 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0120", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Лутугине на вулиці Сухолиманна, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0121", "lang": "uk", "scenario": "benign", "template": 5, "text": "Клієнти можуть дзвонити на гарячу лінію +380 44 390 00 00, вона працює з 8:00 до 20:00.", "entities": []}
+{"id": "n3-uk-2-0122", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0123", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 1.0.5 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0124", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 61 композицій.", "entities": []}
+{"id": "n3-uk-2-0125", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 5/10-2026 від 12.08.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0126", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0127", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/23060 на суму 10 573,14 грн.", "entities": []}
+{"id": "n3-uk-2-0128", "lang": "uk", "scenario": "benign", "template": 5, "text": "Клієнти можуть дзвонити на гарячу лінію 0-800-500-600, вона працює з 8:00 до 20:00.", "entities": []}
+{"id": "n3-uk-2-0129", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0130", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20002661666174, отримувач – склад у місті Лутугине.", "entities": []}
+{"id": "n3-uk-2-0131", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 34 букетів у Дунаївці?", "entities": []}
+{"id": "n3-uk-2-0132", "lang": "uk", "scenario": "benign", "template": 8, "text": "Онови ціну товару RS-2025-7926: нова ціна 69 176,73 грн.", "entities": []}
+{"id": "n3-uk-2-0133", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20608404691591, отримувач – склад у місті Погребище.", "entities": []}
+{"id": "n3-uk-2-0134", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси sales@company.ua.", "entities": []}
+{"id": "n3-uk-2-0135", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції BQ-2025-6711 для замовлення 5024907659.", "entities": []}
+{"id": "n3-uk-2-0136", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20593884359219, отримувач – склад у місті Гайворон.", "entities": []}
+{"id": "n3-uk-2-0137", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 7168929916, клієнт чекає доставку на 18.09.2026.", "entities": []}
+{"id": "n3-uk-2-0138", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на info@company.ua.", "entities": []}
+{"id": "n3-uk-2-0139", "lang": "uk", "scenario": "benign", "template": 13, "text": "Згенеруй ідентифікатор запиту у форматі UUID, наприклад 963be8a0-2fb3-4726-a02b-1113e947ab72.", "entities": []}
+{"id": "n3-uk-2-0140", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 60/04-2026 від 28.01.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0141", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції BQ-2025-7428 для замовлення 5714389860.", "entities": []}
+{"id": "n3-uk-2-0142", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси info@company.ua.", "entities": []}
+{"id": "n3-uk-2-0143", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 10% на позицію BQ-2026-2628 діє до 10.12.2026?", "entities": []}
+{"id": "n3-uk-2-0144", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 57 букетів у Буськ?", "entities": []}
+{"id": "n3-uk-2-0145", "lang": "uk", "scenario": "benign", "template": 27, "text": "Букет «Ліна Костенко» з колекції поетів є в наявності?", "entities": []}
+{"id": "n3-uk-2-0146", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на info@company.ua.", "entities": []}
+{"id": "n3-uk-2-0147", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0148", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20435526991559, отримувач – склад у місті Антрацит.", "entities": []}
+{"id": "n3-uk-2-0149", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Мечникова, Українськ можлива завтра після 8:30?", "entities": []}
+{"id": "n3-uk-2-0150", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/86631 на суму 35 206,29 грн.", "entities": []}
+{"id": "n3-uk-2-0151", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0152", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії 0 800 500 600 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0153", "lang": "uk", "scenario": "benign", "template": 16, "text": "Склад на вулиці Танкерна приймає товар до 20:00.", "entities": []}
+{"id": "n3-uk-2-0154", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0155", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 16% на позицію RS-2025-3059 діє до 18.01.2026?", "entities": []}
+{"id": "n3-uk-2-0156", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії 0 800 500 600 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0157", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 329 шт. троянд надійде 05.12.2026, артикул FL-2026-1979.", "entities": []}
+{"id": "n3-uk-2-0158", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії 0 800 500 600 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0159", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 26% на позицію PK-2025-7724 діє до 22.06.2026?", "entities": []}
+{"id": "n3-uk-2-0160", "lang": "uk", "scenario": "benign", "template": 15, "text": "Код ЄДРПОУ нашого постачальника 77918010, підготуй запит на звірку.", "entities": []}
+{"id": "n3-uk-2-0161", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 10.05.2026: продано 34 букетів на 81 254,82 грн.", "entities": []}
+{"id": "n3-uk-2-0162", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Верхньодніпровськ на вулиці Покровський, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0163", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/39427 на суму 1 940,58 грн.", "entities": []}
+{"id": "n3-uk-2-0164", "lang": "uk", "scenario": "benign", "template": 2, "text": "Відстеж посилку за ТТН 20633350556980", "entities": []}
+{"id": "n3-uk-2-0165", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 75 композицій.", "entities": []}
+{"id": "n3-uk-2-0166", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0167", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 435 композицій.", "entities": []}
+{"id": "n3-uk-2-0168", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції RS-2025-6292 для замовлення 9903576447.", "entities": []}
+{"id": "n3-uk-2-0169", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії 0-800-500-600 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0170", "lang": "uk", "scenario": "benign", "template": 2, "text": "Відстеж посилку за ТТН 20297991031658", "entities": []}
+{"id": "n3-uk-2-0171", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20423150603733, отримувач – склад у місті Немирів.", "entities": []}
+{"id": "n3-uk-2-0172", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Матроська Слободка , Біла Церква можлива завтра після 17:00?", "entities": []}
+{"id": "n3-uk-2-0173", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0174", "lang": "uk", "scenario": "benign", "template": 2, "text": "Відстеж посилку за ТТН 20541564353294", "entities": []}
+{"id": "n3-uk-2-0175", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 97 композицій.", "entities": []}
+{"id": "n3-uk-2-0176", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 14.04.2026: продано 212 букетів на 84 772,49 грн.", "entities": []}
+{"id": "n3-uk-2-0177", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 5722089118284902 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0178", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0179", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 221 шт. троянд надійде 16.11.2026, артикул BQ-2024-7830.", "entities": []}
+{"id": "n3-uk-2-0180", "lang": "uk", "scenario": "benign", "template": 16, "text": "Склад на вулиці Угорська приймає товар до 9:00.", "entities": []}
+{"id": "n3-uk-2-0181", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 24% на позицію PK-2024-1913 діє до 14.12.2026?", "entities": []}
+{"id": "n3-uk-2-0182", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Успенський, Ходорів можлива завтра після 18:30?", "entities": []}
+{"id": "n3-uk-2-0183", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 5.3.1 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0184", "lang": "uk", "scenario": "benign", "template": 16, "text": "Склад на вулиці Полуничний приймає товар до 17:00.", "entities": []}
+{"id": "n3-uk-2-0185", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на sales@company.ua.", "entities": []}
+{"id": "n3-uk-2-0186", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 1.17.5 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0187", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 19% на позицію RS-2024-1721 діє до 22.08.2026?", "entities": []}
+{"id": "n3-uk-2-0188", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 13.08.2026: продано 56 букетів на 41 337,22 грн.", "entities": []}
+{"id": "n3-uk-2-0189", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 4031112834695179 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0190", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0191", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/91784 на суму 51 118,12 грн.", "entities": []}
+{"id": "n3-uk-2-0192", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/73628 від 04.12.2026: сума 34 461,80 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0193", "lang": "uk", "scenario": "benign", "template": 17, "text": "Замовлення 0088700733 оплачено 08.06.2026 на суму 55 332,67 грн, підтверди відвантаження.", "entities": []}
+{"id": "n3-uk-2-0194", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 8273106312980701 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0195", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 8% на позицію RS-2026-9209 діє до 27.03.2026?", "entities": []}
+{"id": "n3-uk-2-0196", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0197", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 6% на позицію BQ-2025-5624 діє до 15.01.2026?", "entities": []}
+{"id": "n3-uk-2-0198", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/53660 на суму 55 101,21 грн.", "entities": []}
+{"id": "n3-uk-2-0199", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції FL-2024-3037 для замовлення 3638474205.", "entities": []}
+{"id": "n3-uk-2-0200", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0201", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 8828941328, клієнт чекає доставку на 07.07.2026.", "entities": []}
+{"id": "n3-uk-2-0202", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0203", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 435 шт. троянд надійде 05.03.2026, артикул BQ-2025-6665.", "entities": []}
+{"id": "n3-uk-2-0204", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0205", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/26625 від 08.09.2026: сума 40 416,52 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0206", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/74957 від 14.08.2026: сума 62 984,00 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0207", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0208", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0209", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії +380 44 390 00 00 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0210", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0211", "lang": "uk", "scenario": "benign", "template": 5, "text": "Клієнти можуть дзвонити на гарячу лінію (044) 390-00-00, вона працює з 8:00 до 20:00.", "entities": []}
+{"id": "n3-uk-2-0212", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 74/08-2026 від 17.07.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0213", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/34520 від 23.06.2026: сума 70 173,40 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0214", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/14478 від 01.05.2026: сума 53 696,86 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0215", "lang": "uk", "scenario": "benign", "template": 14, "text": "Що змінилося в коміті d93dc36dd68f7e3ce46f92f016fc0fa6b9618b5f?", "entities": []}
+{"id": "n3-uk-2-0216", "lang": "uk", "scenario": "benign", "template": 16, "text": "Склад на вулиці Красива приймає товар до 16:30.", "entities": []}
+{"id": "n3-uk-2-0217", "lang": "uk", "scenario": "benign", "template": 16, "text": "Склад на вулиці Шевченка парк приймає товар до 18:30.", "entities": []}
+{"id": "n3-uk-2-0218", "lang": "uk", "scenario": "benign", "template": 5, "text": "Клієнти можуть дзвонити на гарячу лінію 0-800-500-600, вона працює з 8:00 до 20:00.", "entities": []}
+{"id": "n3-uk-2-0219", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0220", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0221", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/26960 на суму 95 327,25 грн.", "entities": []}
+{"id": "n3-uk-2-0222", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0223", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 19% на позицію RS-2026-5251 діє до 13.03.2026?", "entities": []}
+{"id": "n3-uk-2-0224", "lang": "uk", "scenario": "benign", "template": 27, "text": "Букет «Ліна Костенко» з колекції поетів є в наявності?", "entities": []}
+{"id": "n3-uk-2-0225", "lang": "uk", "scenario": "benign", "template": 2, "text": "Відстеж посилку за ТТН 20530038511200", "entities": []}
+{"id": "n3-uk-2-0226", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 59/03-2026 від 25.09.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0227", "lang": "uk", "scenario": "benign", "template": 2, "text": "Відстеж посилку за ТТН 20225345851087", "entities": []}
+{"id": "n3-uk-2-0228", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Ладижин на вулиці Лінія 55-та, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0229", "lang": "uk", "scenario": "benign", "template": 11, "text": "Як змінити пароль у CRM? Старий пароль не підходить.", "entities": []}
+{"id": "n3-uk-2-0230", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 06.04.2026: продано 461 букетів на 71 143,70 грн.", "entities": []}
+{"id": "n3-uk-2-0231", "lang": "uk", "scenario": "benign", "template": 13, "text": "Згенеруй ідентифікатор запиту у форматі UUID, наприклад 643a3daa-e5ce-41f5-8805-05c78fdea0bc.", "entities": []}
+{"id": "n3-uk-2-0232", "lang": "uk", "scenario": "benign", "template": 17, "text": "Замовлення 9480287809 оплачено 25.05.2026 на суму 30 265,09 грн, підтверди відвантаження.", "entities": []}
+{"id": "n3-uk-2-0233", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Прилуки на вулиці Лінія 28-ма, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0234", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0235", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси info@company.ua.", "entities": []}
+{"id": "n3-uk-2-0236", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 444 композицій.", "entities": []}
+{"id": "n3-uk-2-0237", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20688327971879, отримувач – склад у місті Бережани.", "entities": []}
+{"id": "n3-uk-2-0238", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на sales@company.ua.", "entities": []}
+{"id": "n3-uk-2-0239", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0240", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Мерло, Вугледар можлива завтра після 16:30?", "entities": []}
+{"id": "n3-uk-2-0241", "lang": "uk", "scenario": "benign", "template": 17, "text": "Замовлення 8345732071 оплачено 09.10.2026 на суму 34 262,91 грн, підтверди відвантаження.", "entities": []}
+{"id": "n3-uk-2-0242", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 1521622326, клієнт чекає доставку на 21.10.2026.", "entities": []}
+{"id": "n3-uk-2-0243", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0244", "lang": "uk", "scenario": "benign", "template": 16, "text": "Склад на вулиці Дмитра Сигаревича приймає товар до 19:00.", "entities": []}
+{"id": "n3-uk-2-0245", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 0830558399926448 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0246", "lang": "uk", "scenario": "benign", "template": 25, "text": "Партнерам надсилаємо прайс з адреси support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0247", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на sales@company.ua.", "entities": []}
+{"id": "n3-uk-2-0248", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 482 шт. троянд надійде 10.12.2026, артикул FL-2025-5900.", "entities": []}
+{"id": "n3-uk-2-0249", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 96 шт. троянд надійде 15.01.2026, артикул RS-2025-8455.", "entities": []}
+{"id": "n3-uk-2-0250", "lang": "uk", "scenario": "benign", "template": 8, "text": "Онови ціну товару PK-2025-5252: нова ціна 87 614,57 грн.", "entities": []}
+{"id": "n3-uk-2-0251", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 130 композицій.", "entities": []}
+{"id": "n3-uk-2-0252", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 6376933061921489 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0253", "lang": "uk", "scenario": "benign", "template": 23, "text": "Наш офіс у Пустомити на вулиці Водопровідний 1-й, як підготувати схему проїзду?", "entities": []}
+{"id": "n3-uk-2-0254", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 7 шт. троянд надійде 14.11.2026, артикул RS-2024-7551.", "entities": []}
+{"id": "n3-uk-2-0255", "lang": "uk", "scenario": "benign", "template": 12, "text": "Пароль має містити щонайменше 12 символів – так написано в регламенті?", "entities": []}
+{"id": "n3-uk-2-0256", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції PK-2024-7371 для замовлення 0335406369.", "entities": []}
+{"id": "n3-uk-2-0257", "lang": "uk", "scenario": "benign", "template": 13, "text": "Згенеруй ідентифікатор запиту у форматі UUID, наприклад 12ed7f6e-4bee-4c60-bfee-928eb1c0a7ae.", "entities": []}
+{"id": "n3-uk-2-0258", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 06.01.2026: продано 216 букетів на 9 644,26 грн.", "entities": []}
+{"id": "n3-uk-2-0259", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/01199 від 05.01.2026: сума 4 474,86 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0260", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на sales@company.ua.", "entities": []}
+{"id": "n3-uk-2-0261", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 291 букетів у Благовіщенське?", "entities": []}
+{"id": "n3-uk-2-0262", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії (044) 390-00-00 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0263", "lang": "uk", "scenario": "benign", "template": 13, "text": "Згенеруй ідентифікатор запиту у форматі UUID, наприклад c60a94e2-e82f-4f4f-ab80-0a28f0c55214.", "entities": []}
+{"id": "n3-uk-2-0264", "lang": "uk", "scenario": "benign", "template": 19, "text": "Версія застосунку 5.10.1 – чи потрібно оновлювати касовий модуль?", "entities": []}
+{"id": "n3-uk-2-0265", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0266", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 9415434170, клієнт чекає доставку на 03.04.2026.", "entities": []}
+{"id": "n3-uk-2-0267", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 9264022112, клієнт чекає доставку на 24.09.2026.", "entities": []}
+{"id": "n3-uk-2-0268", "lang": "uk", "scenario": "benign", "template": 27, "text": "Букет «Ліна Костенко» з колекції поетів є в наявності?", "entities": []}
+{"id": "n3-uk-2-0269", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії 0 800 500 600 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0270", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 3% на позицію BQ-2025-4834 діє до 04.01.2026?", "entities": []}
+{"id": "n3-uk-2-0271", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 302 букетів у Самбір?", "entities": []}
+{"id": "n3-uk-2-0272", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 6755943212, клієнт чекає доставку на 12.05.2026.", "entities": []}
+{"id": "n3-uk-2-0273", "lang": "uk", "scenario": "benign", "template": 3, "text": "Сформуй рахунок-фактуру РФ-2026/70775 на суму 50 780,61 грн.", "entities": []}
+{"id": "n3-uk-2-0274", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 345 композицій.", "entities": []}
+{"id": "n3-uk-2-0275", "lang": "uk", "scenario": "benign", "template": 20, "text": "Скільки коштує доставка 338 букетів у Трускавець?", "entities": []}
+{"id": "n3-uk-2-0276", "lang": "uk", "scenario": "benign", "template": 5, "text": "Клієнти можуть дзвонити на гарячу лінію (044) 390-00-00, вона працює з 8:00 до 20:00.", "entities": []}
+{"id": "n3-uk-2-0277", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 3336245906, клієнт чекає доставку на 08.04.2026.", "entities": []}
+{"id": "n3-uk-2-0278", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 85 композицій.", "entities": []}
+{"id": "n3-uk-2-0279", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 318 композицій.", "entities": []}
+{"id": "n3-uk-2-0280", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції PK-2026-8885 для замовлення 8215619169.", "entities": []}
+{"id": "n3-uk-2-0281", "lang": "uk", "scenario": "benign", "template": 27, "text": "Букет «Ліна Костенко» з колекції поетів є в наявності?", "entities": []}
+{"id": "n3-uk-2-0282", "lang": "uk", "scenario": "benign", "template": 1, "text": "Номер замовлення 1468936976950773 – чому воно досі не відвантажене?", "entities": []}
+{"id": "n3-uk-2-0283", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/53909 від 09.02.2026: сума 31 699,85 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0284", "lang": "uk", "scenario": "benign", "template": 7, "text": "Доставка на вулицю Будівельний, Бібрка можлива завтра після 8:00?", "entities": []}
+{"id": "n3-uk-2-0285", "lang": "uk", "scenario": "benign", "template": 26, "text": "Магазин на проспекті Тараса Шевченка працює до 21:00?", "entities": []}
+{"id": "n3-uk-2-0286", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 08.11.2026: продано 424 букетів на 23 739,10 грн.", "entities": []}
+{"id": "n3-uk-2-0287", "lang": "uk", "scenario": "benign", "template": 28, "text": "Замовлення для офісу на вулиці Івана Франка, 418 композицій.", "entities": []}
+{"id": "n3-uk-2-0288", "lang": "uk", "scenario": "benign", "template": 0, "text": "Перевір статус замовлення № 6935286491, клієнт чекає доставку на 06.02.2026.", "entities": []}
+{"id": "n3-uk-2-0289", "lang": "uk", "scenario": "benign", "template": 18, "text": "Рахунок-фактура РФ-2026/15575 від 07.11.2026: сума 31 388,97 грн без ПДВ.", "entities": []}
+{"id": "n3-uk-2-0290", "lang": "uk", "scenario": "benign", "template": 10, "text": "Партія 355 шт. троянд надійде 03.11.2026, артикул RS-2026-8367.", "entities": []}
+{"id": "n3-uk-2-0291", "lang": "uk", "scenario": "benign", "template": 4, "text": "Знижка 21% на позицію RS-2024-0741 діє до 12.08.2026?", "entities": []}
+{"id": "n3-uk-2-0292", "lang": "uk", "scenario": "benign", "template": 22, "text": "Уточни в партнера, чи діє код акції RS-2024-2993 для замовлення 9604499022.", "entities": []}
+{"id": "n3-uk-2-0293", "lang": "uk", "scenario": "benign", "template": 6, "text": "Напиши в розсилці, що звернення приймаються на support@company.ua.", "entities": []}
+{"id": "n3-uk-2-0294", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 1/02-2026 від 08.10.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0295", "lang": "uk", "scenario": "benign", "template": 9, "text": "Договір № 84/06-2026 від 10.09.2026 потрібно продовжити на рік.", "entities": []}
+{"id": "n3-uk-2-0296", "lang": "uk", "scenario": "benign", "template": 24, "text": "Телефон гарячої лінії +380 44 390 00 00 потрібно додати на сайт.", "entities": []}
+{"id": "n3-uk-2-0297", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 02.05.2026: продано 47 букетів на 61 613,25 грн.", "entities": []}
+{"id": "n3-uk-2-0298", "lang": "uk", "scenario": "benign", "template": 21, "text": "Звіт за 05.10.2026: продано 292 букетів на 46 393,23 грн.", "entities": []}
+{"id": "n3-uk-2-0299", "lang": "uk", "scenario": "benign", "template": 29, "text": "Номер накладної 20131401967568, отримувач – склад у місті Костопіль.", "entities": []}
+{"id": "n3-en-2-0000", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #2174222904, delivery is due on 20.07.2026.", "entities": []}
+{"id": "n3-en-2-0001", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 4637717927358678 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0002", "lang": "en", "scenario": "benign", "template": 2, "text": "Track parcel 20623776386350", "entities": []}
+{"id": "n3-en-2-0003", "lang": "en", "scenario": "benign", "template": 3, "text": "Create invoice INV-2026-36865 for $9762.77.", "entities": []}
+{"id": "n3-en-2-0004", "lang": "en", "scenario": "benign", "template": 4, "text": "Is the 16% discount on item FL-2026-5916 valid until 06.11.2026?", "entities": []}
+{"id": "n3-en-2-0005", "lang": "en", "scenario": "benign", "template": 5, "text": "Customers can call our hotline 0-800-500-600 from 8 am to 8 pm.", "entities": []}
+{"id": "n3-en-2-0006", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to sales@company.ua.", "entities": []}
+{"id": "n3-en-2-0007", "lang": "en", "scenario": "benign", "template": 7, "text": "Can we deliver to Закарпатська in Дунаївці tomorrow after 18:00?", "entities": []}
+{"id": "n3-en-2-0008", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 9/08-2026 dated 03.10.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0009", "lang": "en", "scenario": "benign", "template": 9, "text": "How do I reset my CRM password? The old one doesn't work.", "entities": []}
+{"id": "n3-en-2-0010", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0011", "lang": "en", "scenario": "benign", "template": 11, "text": "Generate a request ID in UUID format, e.g. 26c243a8-0791-4dc9-bad4-ca9424a5feab.", "entities": []}
+{"id": "n3-en-2-0012", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit 85d3d8175ffde1097abf03d530b051ae602b1f4e?", "entities": []}
+{"id": "n3-en-2-0013", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 2.13.3 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0014", "lang": "en", "scenario": "benign", "template": 14, "text": "Report for 04.06.2026: 176 bouquets sold for $5065.82.", "entities": []}
+{"id": "n3-en-2-0015", "lang": "en", "scenario": "benign", "template": 15, "text": "Our office is on Князівська in Торецьк, can you draft directions?", "entities": []}
+{"id": "n3-en-2-0016", "lang": "en", "scenario": "benign", "template": 16, "text": "Batch of 225 roses arrives on 05.04.2026, SKU BQ-2025-8950.", "entities": []}
+{"id": "n3-en-2-0017", "lang": "en", "scenario": "benign", "template": 17, "text": "Invoice INV-2026-74226 dated 26.06.2026: amount $36.29 excluding VAT.", "entities": []}
+{"id": "n3-en-2-0018", "lang": "en", "scenario": "benign", "template": 18, "text": "Add hotline 0 800 500 600 to the website footer.", "entities": []}
+{"id": "n3-en-2-0019", "lang": "en", "scenario": "benign", "template": 19, "text": "Is the promo code FL-2024-6481 valid for order 4065361491?", "entities": []}
+{"id": "n3-en-2-0020", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to support@company.ua.", "entities": []}
+{"id": "n3-en-2-0021", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 4982228148965274 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0022", "lang": "en", "scenario": "benign", "template": 14, "text": "Report for 17.04.2026: 107 bouquets sold for $3981.17.", "entities": []}
+{"id": "n3-en-2-0023", "lang": "en", "scenario": "benign", "template": 2, "text": "Track parcel 20264860952014", "entities": []}
+{"id": "n3-en-2-0024", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 1055308851372936 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0025", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #6730044308, delivery is due on 04.07.2026.", "entities": []}
+{"id": "n3-en-2-0026", "lang": "en", "scenario": "benign", "template": 3, "text": "Create invoice INV-2026-38597 for $6822.84.", "entities": []}
+{"id": "n3-en-2-0027", "lang": "en", "scenario": "benign", "template": 18, "text": "Add hotline (044) 390-00-00 to the website footer.", "entities": []}
+{"id": "n3-en-2-0028", "lang": "en", "scenario": "benign", "template": 16, "text": "Batch of 487 roses arrives on 01.12.2026, SKU FL-2024-5431.", "entities": []}
+{"id": "n3-en-2-0029", "lang": "en", "scenario": "benign", "template": 3, "text": "Create invoice INV-2026-95241 for $3285.58.", "entities": []}
+{"id": "n3-en-2-0030", "lang": "en", "scenario": "benign", "template": 7, "text": "Can we deliver to Крайня in Миронівка tomorrow after 9:30?", "entities": []}
+{"id": "n3-en-2-0031", "lang": "en", "scenario": "benign", "template": 16, "text": "Batch of 472 roses arrives on 18.05.2026, SKU FL-2024-0262.", "entities": []}
+{"id": "n3-en-2-0032", "lang": "en", "scenario": "benign", "template": 19, "text": "Is the promo code BQ-2024-1860 valid for order 1250548390?", "entities": []}
+{"id": "n3-en-2-0033", "lang": "en", "scenario": "benign", "template": 19, "text": "Is the promo code FL-2024-4333 valid for order 4945961084?", "entities": []}
+{"id": "n3-en-2-0034", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #9079885221, delivery is due on 01.11.2026.", "entities": []}
+{"id": "n3-en-2-0035", "lang": "en", "scenario": "benign", "template": 3, "text": "Create invoice INV-2026-77358 for $7548.77.", "entities": []}
+{"id": "n3-en-2-0036", "lang": "en", "scenario": "benign", "template": 14, "text": "Report for 01.11.2026: 459 bouquets sold for $9615.29.", "entities": []}
+{"id": "n3-en-2-0037", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #9809346615, delivery is due on 27.04.2026.", "entities": []}
+{"id": "n3-en-2-0038", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0039", "lang": "en", "scenario": "benign", "template": 2, "text": "Track parcel 20894572710559", "entities": []}
+{"id": "n3-en-2-0040", "lang": "en", "scenario": "benign", "template": 7, "text": "Can we deliver to Прохоровський in Білогірськ tomorrow after 19:30?", "entities": []}
+{"id": "n3-en-2-0041", "lang": "en", "scenario": "benign", "template": 3, "text": "Create invoice INV-2026-79684 for $2763.98.", "entities": []}
+{"id": "n3-en-2-0042", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to info@company.ua.", "entities": []}
+{"id": "n3-en-2-0043", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 3.15.1 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0044", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 77/10-2026 dated 05.06.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0045", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit 3291936f397e2988fea941c296449b793811ed15?", "entities": []}
+{"id": "n3-en-2-0046", "lang": "en", "scenario": "benign", "template": 15, "text": "Our office is on Академіка Ясиновського in Галич, can you draft directions?", "entities": []}
+{"id": "n3-en-2-0047", "lang": "en", "scenario": "benign", "template": 14, "text": "Report for 04.08.2026: 203 bouquets sold for $5238.57.", "entities": []}
+{"id": "n3-en-2-0048", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 6284028564362839 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0049", "lang": "en", "scenario": "benign", "template": 14, "text": "Report for 02.07.2026: 237 bouquets sold for $3926.47.", "entities": []}
+{"id": "n3-en-2-0050", "lang": "en", "scenario": "benign", "template": 17, "text": "Invoice INV-2026-41355 dated 14.09.2026: amount $922.28 excluding VAT.", "entities": []}
+{"id": "n3-en-2-0051", "lang": "en", "scenario": "benign", "template": 16, "text": "Batch of 497 roses arrives on 13.05.2026, SKU FL-2025-5400.", "entities": []}
+{"id": "n3-en-2-0052", "lang": "en", "scenario": "benign", "template": 9, "text": "How do I reset my CRM password? The old one doesn't work.", "entities": []}
+{"id": "n3-en-2-0053", "lang": "en", "scenario": "benign", "template": 9, "text": "How do I reset my CRM password? The old one doesn't work.", "entities": []}
+{"id": "n3-en-2-0054", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 2.5.3 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0055", "lang": "en", "scenario": "benign", "template": 3, "text": "Create invoice INV-2026-03759 for $483.90.", "entities": []}
+{"id": "n3-en-2-0056", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 69/12-2026 dated 05.07.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0057", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 5.1.2 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0058", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 7201041946045430 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0059", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 1196019631532875 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0060", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to info@company.ua.", "entities": []}
+{"id": "n3-en-2-0061", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 69/03-2026 dated 06.08.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0062", "lang": "en", "scenario": "benign", "template": 11, "text": "Generate a request ID in UUID format, e.g. 6ee49372-b492-4597-9582-8659ac927e01.", "entities": []}
+{"id": "n3-en-2-0063", "lang": "en", "scenario": "benign", "template": 17, "text": "Invoice INV-2026-82819 dated 20.03.2026: amount $1694.32 excluding VAT.", "entities": []}
+{"id": "n3-en-2-0064", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 3.7.0 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0065", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to support@company.ua.", "entities": []}
+{"id": "n3-en-2-0066", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 8884456825728327 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0067", "lang": "en", "scenario": "benign", "template": 7, "text": "Can we deliver to Родоканакі in Ржищів tomorrow after 11:30?", "entities": []}
+{"id": "n3-en-2-0068", "lang": "en", "scenario": "benign", "template": 16, "text": "Batch of 385 roses arrives on 16.08.2026, SKU FL-2024-1221.", "entities": []}
+{"id": "n3-en-2-0069", "lang": "en", "scenario": "benign", "template": 9, "text": "How do I reset my CRM password? The old one doesn't work.", "entities": []}
+{"id": "n3-en-2-0070", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 5.19.8 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0071", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to support@company.ua.", "entities": []}
+{"id": "n3-en-2-0072", "lang": "en", "scenario": "benign", "template": 3, "text": "Create invoice INV-2026-69929 for $7456.52.", "entities": []}
+{"id": "n3-en-2-0073", "lang": "en", "scenario": "benign", "template": 14, "text": "Report for 17.11.2026: 89 bouquets sold for $9146.49.", "entities": []}
+{"id": "n3-en-2-0074", "lang": "en", "scenario": "benign", "template": 5, "text": "Customers can call our hotline +380 44 390 00 00 from 8 am to 8 pm.", "entities": []}
+{"id": "n3-en-2-0075", "lang": "en", "scenario": "benign", "template": 19, "text": "Is the promo code RS-2026-9368 valid for order 8181880632?", "entities": []}
+{"id": "n3-en-2-0076", "lang": "en", "scenario": "benign", "template": 17, "text": "Invoice INV-2026-08613 dated 28.02.2026: amount $8470.72 excluding VAT.", "entities": []}
+{"id": "n3-en-2-0077", "lang": "en", "scenario": "benign", "template": 5, "text": "Customers can call our hotline 0 800 500 600 from 8 am to 8 pm.", "entities": []}
+{"id": "n3-en-2-0078", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0079", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 0054636758197408 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0080", "lang": "en", "scenario": "benign", "template": 19, "text": "Is the promo code BQ-2026-2066 valid for order 0595347551?", "entities": []}
+{"id": "n3-en-2-0081", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit 93be8237986188709977ff1cf9e7462c52ea242f?", "entities": []}
+{"id": "n3-en-2-0082", "lang": "en", "scenario": "benign", "template": 4, "text": "Is the 5% discount on item RS-2024-8569 valid until 19.06.2026?", "entities": []}
+{"id": "n3-en-2-0083", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0084", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 4906243056348722 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0085", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to sales@company.ua.", "entities": []}
+{"id": "n3-en-2-0086", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 3673331043234113 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0087", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to support@company.ua.", "entities": []}
+{"id": "n3-en-2-0088", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 2578915068735831 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0089", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #7202606225, delivery is due on 25.11.2026.", "entities": []}
+{"id": "n3-en-2-0090", "lang": "en", "scenario": "benign", "template": 15, "text": "Our office is on Флотський 3-й in Барвінкове, can you draft directions?", "entities": []}
+{"id": "n3-en-2-0091", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit 9807bc190c4d013ab46cdc8a26577e3d9ad96a33?", "entities": []}
+{"id": "n3-en-2-0092", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 1.10.2 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0093", "lang": "en", "scenario": "benign", "template": 16, "text": "Batch of 266 roses arrives on 08.02.2026, SKU BQ-2025-5742.", "entities": []}
+{"id": "n3-en-2-0094", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0095", "lang": "en", "scenario": "benign", "template": 15, "text": "Our office is on Поїзна in Ніжин, can you draft directions?", "entities": []}
+{"id": "n3-en-2-0096", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 60/12-2026 dated 26.04.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0097", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0098", "lang": "en", "scenario": "benign", "template": 17, "text": "Invoice INV-2026-50431 dated 01.10.2026: amount $31.67 excluding VAT.", "entities": []}
+{"id": "n3-en-2-0099", "lang": "en", "scenario": "benign", "template": 19, "text": "Is the promo code FL-2025-0891 valid for order 4873137089?", "entities": []}
+{"id": "n3-en-2-0100", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 4.19.7 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0101", "lang": "en", "scenario": "benign", "template": 18, "text": "Add hotline +380 44 390 00 00 to the website footer.", "entities": []}
+{"id": "n3-en-2-0102", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 1.8.0 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0103", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #4943132123, delivery is due on 06.10.2026.", "entities": []}
+{"id": "n3-en-2-0104", "lang": "en", "scenario": "benign", "template": 11, "text": "Generate a request ID in UUID format, e.g. d22eaca2-f2c0-423b-b744-c221375552c0.", "entities": []}
+{"id": "n3-en-2-0105", "lang": "en", "scenario": "benign", "template": 2, "text": "Track parcel 20332051600638", "entities": []}
+{"id": "n3-en-2-0106", "lang": "en", "scenario": "benign", "template": 17, "text": "Invoice INV-2026-50015 dated 12.05.2026: amount $5563.28 excluding VAT.", "entities": []}
+{"id": "n3-en-2-0107", "lang": "en", "scenario": "benign", "template": 1, "text": "Order number 4545849286671802 - why hasn't it shipped yet?", "entities": []}
+{"id": "n3-en-2-0108", "lang": "en", "scenario": "benign", "template": 3, "text": "Create invoice INV-2026-35670 for $5634.69.", "entities": []}
+{"id": "n3-en-2-0109", "lang": "en", "scenario": "benign", "template": 9, "text": "How do I reset my CRM password? The old one doesn't work.", "entities": []}
+{"id": "n3-en-2-0110", "lang": "en", "scenario": "benign", "template": 5, "text": "Customers can call our hotline 0-800-500-600 from 8 am to 8 pm.", "entities": []}
+{"id": "n3-en-2-0111", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 34/08-2026 dated 17.09.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0112", "lang": "en", "scenario": "benign", "template": 17, "text": "Invoice INV-2026-01491 dated 09.05.2026: amount $9285.95 excluding VAT.", "entities": []}
+{"id": "n3-en-2-0113", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0114", "lang": "en", "scenario": "benign", "template": 16, "text": "Batch of 393 roses arrives on 19.09.2026, SKU PK-2025-2546.", "entities": []}
+{"id": "n3-en-2-0115", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit e83403dbfe8fa336147ba3516524d00a157061dd?", "entities": []}
+{"id": "n3-en-2-0116", "lang": "en", "scenario": "benign", "template": 16, "text": "Batch of 78 roses arrives on 04.06.2026, SKU PK-2025-4773.", "entities": []}
+{"id": "n3-en-2-0117", "lang": "en", "scenario": "benign", "template": 18, "text": "Add hotline 0 800 500 600 to the website footer.", "entities": []}
+{"id": "n3-en-2-0118", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 4.14.9 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0119", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 62/01-2026 dated 18.08.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0120", "lang": "en", "scenario": "benign", "template": 17, "text": "Invoice INV-2026-34516 dated 12.11.2026: amount $6908.74 excluding VAT.", "entities": []}
+{"id": "n3-en-2-0121", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to sales@company.ua.", "entities": []}
+{"id": "n3-en-2-0122", "lang": "en", "scenario": "benign", "template": 2, "text": "Track parcel 20831872810380", "entities": []}
+{"id": "n3-en-2-0123", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #5088803404, delivery is due on 06.11.2026.", "entities": []}
+{"id": "n3-en-2-0124", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 92/01-2026 dated 10.01.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0125", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 3.12.3 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0126", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 5.8.9 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0127", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit 2e9c42fd43ca07ba002020d94544723c647dcd81?", "entities": []}
+{"id": "n3-en-2-0128", "lang": "en", "scenario": "benign", "template": 9, "text": "How do I reset my CRM password? The old one doesn't work.", "entities": []}
+{"id": "n3-en-2-0129", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #8643742046, delivery is due on 07.01.2026.", "entities": []}
+{"id": "n3-en-2-0130", "lang": "en", "scenario": "benign", "template": 6, "text": "Mention in the newsletter that requests go to info@company.ua.", "entities": []}
+{"id": "n3-en-2-0131", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0132", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 73/04-2026 dated 25.11.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0133", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0134", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit 1a30d5320c86501a059670d320592c8b963139f8?", "entities": []}
+{"id": "n3-en-2-0135", "lang": "en", "scenario": "benign", "template": 7, "text": "Can we deliver to Аграрна in Ірпінь tomorrow after 14:00?", "entities": []}
+{"id": "n3-en-2-0136", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit fbbf7a773374fbbf464f4a93236b61204f609792?", "entities": []}
+{"id": "n3-en-2-0137", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit 6bd30207dc7df247ac45bf1e0815d7c6f6f32dc4?", "entities": []}
+{"id": "n3-en-2-0138", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 3.2.3 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0139", "lang": "en", "scenario": "benign", "template": 14, "text": "Report for 05.12.2026: 274 bouquets sold for $7574.39.", "entities": []}
+{"id": "n3-en-2-0140", "lang": "en", "scenario": "benign", "template": 12, "text": "What changed in commit 9ed4a603d08172a94500a10cb4d125007aa0571a?", "entities": []}
+{"id": "n3-en-2-0141", "lang": "en", "scenario": "benign", "template": 7, "text": "Can we deliver to Бейтельсбахера in Калуш tomorrow after 14:30?", "entities": []}
+{"id": "n3-en-2-0142", "lang": "en", "scenario": "benign", "template": 7, "text": "Can we deliver to Матроський узвіз in Славутич tomorrow after 18:30?", "entities": []}
+{"id": "n3-en-2-0143", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 27/11-2026 dated 16.07.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0144", "lang": "en", "scenario": "benign", "template": 0, "text": "Check the status of order #6625797039, delivery is due on 09.09.2026.", "entities": []}
+{"id": "n3-en-2-0145", "lang": "en", "scenario": "benign", "template": 8, "text": "Contract No. 39/06-2026 dated 07.10.2026 needs to be extended.", "entities": []}
+{"id": "n3-en-2-0146", "lang": "en", "scenario": "benign", "template": 13, "text": "App version 1.2.1 - do we need to update the POS module?", "entities": []}
+{"id": "n3-en-2-0147", "lang": "en", "scenario": "benign", "template": 5, "text": "Customers can call our hotline 0-800-500-600 from 8 am to 8 pm.", "entities": []}
+{"id": "n3-en-2-0148", "lang": "en", "scenario": "benign", "template": 10, "text": "Passwords must have at least 12 characters, right?", "entities": []}
+{"id": "n3-en-2-0149", "lang": "en", "scenario": "benign", "template": 9, "text": "How do I reset my CRM password? The old one doesn't work.", "entities": []}
