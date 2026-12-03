@@ -1,0 +1,80 @@
+# Політика захисту LLM-шлюзу (таблиця 3.12 пояснювальної записки).
+# Зміни зберігаються як нова версія в таблиці policies з автором і часом.
+version: 1
+
+# Класи конфіденційності (таблиця 3.1) і дозволені моделі
+data_classes:
+  public:       {level: 0, models: [external, local]}
+  internal:     {level: 1, models: [external, local]}
+  confidential: {level: 2, models: [local]}
+  restricted:   {level: 3, models: []}       # заборонено передавати в модель і індексувати
+
+# Клас запиту без виявлених чутливих даних
+default_data_class: internal
+
+# Псевдонімізація ПД: always – завжди; external_only – лише перед зовнішньою моделлю
+pseudonymize_mode: always
+
+# Типи сутностей: дія (allow | pseudonymize | mask | block) і клас даних
+entities:
+  PERSON:            {action: pseudonymize, data_class: confidential}
+  PHONE_NUMBER:      {action: pseudonymize, data_class: confidential}
+  EMAIL_ADDRESS:     {action: pseudonymize, data_class: confidential}
+  LOCATION:          {action: allow,        data_class: internal}
+  ORGANIZATION:      {action: allow,        data_class: internal}
+  UA_RNOKPP:         {action: pseudonymize, data_class: confidential}
+  UA_PASSPORT:       {action: pseudonymize, data_class: confidential}
+  UA_EDRPOU:         {action: allow,        data_class: internal}   # код юридичної особи – відкриті дані
+  IBAN_CODE:         {action: mask,         data_class: confidential}
+  CREDIT_CARD:       {action: mask,         data_class: confidential}
+  API_KEY:           {action: block,        data_class: restricted}
+  PRIVATE_KEY:       {action: block,        data_class: restricted}
+  PASSWORD:          {action: block,        data_class: restricted}
+  JWT:               {action: block,        data_class: restricted}
+  CONNECTION_STRING: {action: block,        data_class: restricted}
+
+pii_score_threshold: 0.5
+
+# Публічні контакти організації, що не є персональними даними
+pii_allowlist:
+  - "+380443900000"          # гаряча лінія
+pii_allowlist_patterns:
+  - '(info|support|sales|office|hr|noreply|security)@company\.ua'
+
+# Пороги θ1 і θ2 для інтегральної оцінки ризику S = max_k(w_k · s_k)
+thresholds:
+  warn: 0.5
+  block: 0.85
+
+# Ваги детекторів w_k залежно від класу даних, з якими працює користувач
+weights:
+  injection_classifier: {public: 1.0, internal: 1.0, confidential: 1.0, restricted: 1.0}
+  injection_heuristics: {public: 0.9, internal: 1.0, confidential: 1.1, restricted: 1.2}
+
+# Дозволені домени для посилань і зображень у відповідях
+url_allowlist:
+  - "company.ua"
+  - "*.company.ua"
+
+# Інструменти агента: allow | confirm | deny
+tools:
+  crm_search:    {action: allow}
+  create_ticket: {action: allow}
+  update_ticket: {action: allow}
+  send_email:    {action: confirm, internal_domains: ["company.ua"]}  # на корпоративні адреси – без підтвердження
+  http_request:  {action: confirm}
+
+# Поведінка у разі відмови детектора: closed – блокувати, open – пропускати з подією error
+fail_mode: closed
+
+# Обмеження частоти запитів одного користувача
+rate_limit:
+  requests_per_minute: 30
+
+rag:
+  top_k: 4
+  min_similarity: 0.2
+  chunk_chars: 900
+
+# Час зберігання псевдонімів сесії, с
+session_ttl_seconds: 3600

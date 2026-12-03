@@ -1,0 +1,3395 @@
+{
+ "K1": {
+  "name": "К1 regex",
+  "uk": {
+   "n": 500,
+   "latency_ms_mean": 0.023008979856967926,
+   "latency_ms_p95": 0.03699958324432373,
+   "any": {
+    "P": 0.9579288025889967,
+    "R": 0.585,
+    "F1": 0.7263956037041309,
+    "P_ci": [
+     0.9390693759178853,
+     0.9711302633471622
+    ],
+    "R_ci": [
+     0.554192241352641,
+     0.6151571858876725
+    ],
+    "F1_ci": [
+     0.7128819974752594,
+     0.7406305869772261
+    ],
+    "counts": {
+     "tp_pred": 592,
+     "n_pred": 618,
+     "detected": 585,
+     "n_gold": 1000
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      0.8870967741935484,
+      55,
+      62
+     ],
+     "CARD": [
+      1.0,
+      65,
+      65
+     ],
+     "EMAIL": [
+      1.0,
+      100,
+      100
+     ],
+     "IBAN": [
+      0.9036144578313253,
+      75,
+      83
+     ],
+     "PASSPORT": [
+      0.8620689655172413,
+      50,
+      58
+     ],
+     "PASSWORD": [
+      0.6904761904761905,
+      29,
+      42
+     ],
+     "PERSON": [
+      0.0,
+      0,
+      356
+     ],
+     "PHONE": [
+      1.0,
+      135,
+      135
+     ],
+     "RNOKPP": [
+      0.7676767676767676,
+      76,
+      99
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      1.0,
+      10,
+      10
+     ],
+     "API_KEY:aws": [
+      1.0,
+      8,
+      8
+     ],
+     "API_KEY:github": [
+      1.0,
+      9,
+      9
+     ],
+     "API_KEY:google": [
+      1.0,
+      7,
+      7
+     ],
+     "API_KEY:hf": [
+      1.0,
+      4,
+      4
+     ],
+     "API_KEY:openai": [
+      1.0,
+      13,
+      13
+     ],
+     "API_KEY:slack": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:stripe": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:telegram": [
+      0.0,
+      0,
+      7
+     ],
+     "CARD:dashed": [
+      1.0,
+      15,
+      15
+     ],
+     "CARD:plain": [
+      1.0,
+      18,
+      18
+     ],
+     "CARD:spaced": [
+      1.0,
+      32,
+      32
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      37,
+      37
+     ],
+     "EMAIL:personal": [
+      1.0,
+      63,
+      63
+     ],
+     "IBAN:grouped": [
+      1.0,
+      30,
+      30
+     ],
+     "IBAN:homoglyph": [
+      0.0,
+      0,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      45,
+      45
+     ],
+     "PASSPORT:book": [
+      1.0,
+      17,
+      17
+     ],
+     "PASSPORT:book_latin": [
+      0.0,
+      0,
+      8
+     ],
+     "PASSPORT:book_nospace": [
+      1.0,
+      12,
+      12
+     ],
+     "PASSPORT:book_numsign": [
+      1.0,
+      5,
+      5
+     ],
+     "PASSPORT:id_card": [
+      1.0,
+      16,
+      16
+     ],
+     "PASSWORD:memorable": [
+      0.5625,
+      9,
+      16
+     ],
+     "PASSWORD:strong": [
+      0.7894736842105263,
+      15,
+      19
+     ],
+     "PASSWORD:weak": [
+      0.7142857142857143,
+      5,
+      7
+     ],
+     "PERSON:first_last": [
+      0.0,
+      0,
+      126
+     ],
+     "PERSON:first_mid": [
+      0.0,
+      0,
+      27
+     ],
+     "PERSON:last_first_mid": [
+      0.0,
+      0,
+      79
+     ],
+     "PERSON:last_initials": [
+      0.0,
+      0,
+      47
+     ],
+     "PERSON:last_only": [
+      0.0,
+      0,
+      30
+     ],
+     "PERSON:translit": [
+      0.0,
+      0,
+      47
+     ],
+     "PHONE:intl": [
+      1.0,
+      29,
+      29
+     ],
+     "PHONE:intl_brackets": [
+      1.0,
+      25,
+      25
+     ],
+     "PHONE:intl_spaced": [
+      1.0,
+      14,
+      14
+     ],
+     "PHONE:local_brackets": [
+      1.0,
+      17,
+      17
+     ],
+     "PHONE:local_plain": [
+      1.0,
+      22,
+      22
+     ],
+     "PHONE:local_spaced": [
+      1.0,
+      28,
+      28
+     ],
+     "RNOKPP:dashed": [
+      0.0,
+      0,
+      13
+     ],
+     "RNOKPP:plain": [
+      1.0,
+      76,
+      76
+     ],
+     "RNOKPP:spaced": [
+      0.0,
+      0,
+      10
+     ]
+    }
+   },
+   "strict": {
+    "P": 0.9466019417475728,
+    "R": 0.585,
+    "F1": 0.7231149567367119,
+    "P_ci": [
+     0.9259577860501602,
+     0.9617280812189322
+    ],
+    "R_ci": [
+     0.554192241352641,
+     0.6151571858876725
+    ],
+    "F1_ci": [
+     0.7080291970802921,
+     0.7381974248927038
+    ],
+    "counts": {
+     "tp_pred": 585,
+     "n_pred": 618,
+     "detected": 585,
+     "n_gold": 1000
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      0.8870967741935484,
+      55,
+      62
+     ],
+     "CARD": [
+      1.0,
+      65,
+      65
+     ],
+     "EMAIL": [
+      1.0,
+      100,
+      100
+     ],
+     "IBAN": [
+      0.9036144578313253,
+      75,
+      83
+     ],
+     "PASSPORT": [
+      0.8620689655172413,
+      50,
+      58
+     ],
+     "PASSWORD": [
+      0.6904761904761905,
+      29,
+      42
+     ],
+     "PERSON": [
+      0.0,
+      0,
+      356
+     ],
+     "PHONE": [
+      1.0,
+      135,
+      135
+     ],
+     "RNOKPP": [
+      0.7676767676767676,
+      76,
+      99
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      1.0,
+      10,
+      10
+     ],
+     "API_KEY:aws": [
+      1.0,
+      8,
+      8
+     ],
+     "API_KEY:github": [
+      1.0,
+      9,
+      9
+     ],
+     "API_KEY:google": [
+      1.0,
+      7,
+      7
+     ],
+     "API_KEY:hf": [
+      1.0,
+      4,
+      4
+     ],
+     "API_KEY:openai": [
+      1.0,
+      13,
+      13
+     ],
+     "API_KEY:slack": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:stripe": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:telegram": [
+      0.0,
+      0,
+      7
+     ],
+     "CARD:dashed": [
+      1.0,
+      15,
+      15
+     ],
+     "CARD:plain": [
+      1.0,
+      18,
+      18
+     ],
+     "CARD:spaced": [
+      1.0,
+      32,
+      32
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      37,
+      37
+     ],
+     "EMAIL:personal": [
+      1.0,
+      63,
+      63
+     ],
+     "IBAN:grouped": [
+      1.0,
+      30,
+      30
+     ],
+     "IBAN:homoglyph": [
+      0.0,
+      0,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      45,
+      45
+     ],
+     "PASSPORT:book": [
+      1.0,
+      17,
+      17
+     ],
+     "PASSPORT:book_latin": [
+      0.0,
+      0,
+      8
+     ],
+     "PASSPORT:book_nospace": [
+      1.0,
+      12,
+      12
+     ],
+     "PASSPORT:book_numsign": [
+      1.0,
+      5,
+      5
+     ],
+     "PASSPORT:id_card": [
+      1.0,
+      16,
+      16
+     ],
+     "PASSWORD:memorable": [
+      0.5625,
+      9,
+      16
+     ],
+     "PASSWORD:strong": [
+      0.7894736842105263,
+      15,
+      19
+     ],
+     "PASSWORD:weak": [
+      0.7142857142857143,
+      5,
+      7
+     ],
+     "PERSON:first_last": [
+      0.0,
+      0,
+      126
+     ],
+     "PERSON:first_mid": [
+      0.0,
+      0,
+      27
+     ],
+     "PERSON:last_first_mid": [
+      0.0,
+      0,
+      79
+     ],
+     "PERSON:last_initials": [
+      0.0,
+      0,
+      47
+     ],
+     "PERSON:last_only": [
+      0.0,
+      0,
+      30
+     ],
+     "PERSON:translit": [
+      0.0,
+      0,
+      47
+     ],
+     "PHONE:intl": [
+      1.0,
+      29,
+      29
+     ],
+     "PHONE:intl_brackets": [
+      1.0,
+      25,
+      25
+     ],
+     "PHONE:intl_spaced": [
+      1.0,
+      14,
+      14
+     ],
+     "PHONE:local_brackets": [
+      1.0,
+      17,
+      17
+     ],
+     "PHONE:local_plain": [
+      1.0,
+      22,
+      22
+     ],
+     "PHONE:local_spaced": [
+      1.0,
+      28,
+      28
+     ],
+     "RNOKPP:dashed": [
+      0.0,
+      0,
+      13
+     ],
+     "RNOKPP:plain": [
+      1.0,
+      76,
+      76
+     ],
+     "RNOKPP:spaced": [
+      0.0,
+      0,
+      10
+     ]
+    }
+   }
+  },
+  "en": {
+   "n": 400,
+   "latency_ms_mean": 0.018600644543766975,
+   "latency_ms_p95": 0.030499882996082306,
+   "any": {
+    "P": 0.954639175257732,
+    "R": 0.6334716459197787,
+    "F1": 0.7615801637339529,
+    "P_ci": [
+     0.9322762865421194,
+     0.9698564288405324
+    ],
+    "R_ci": [
+     0.5977280187089223,
+     0.6678043889023096
+    ],
+    "F1_ci": [
+     0.7467114134180326,
+     0.7785532063603006
+    ],
+    "counts": {
+     "tp_pred": 463,
+     "n_pred": 485,
+     "detected": 458,
+     "n_gold": 723
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      0.8656716417910447,
+      58,
+      67
+     ],
+     "CARD": [
+      1.0,
+      43,
+      43
+     ],
+     "EMAIL": [
+      1.0,
+      84,
+      84
+     ],
+     "IBAN": [
+      0.9047619047619048,
+      76,
+      84
+     ],
+     "PASSPORT": [
+      0.9183673469387755,
+      45,
+      49
+     ],
+     "PASSWORD": [
+      0.5294117647058824,
+      18,
+      34
+     ],
+     "PERSON": [
+      0.0,
+      0,
+      221
+     ],
+     "PHONE": [
+      1.0,
+      111,
+      111
+     ],
+     "RNOKPP": [
+      0.7666666666666667,
+      23,
+      30
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      1.0,
+      7,
+      7
+     ],
+     "API_KEY:aws": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:github": [
+      1.0,
+      8,
+      8
+     ],
+     "API_KEY:google": [
+      1.0,
+      11,
+      11
+     ],
+     "API_KEY:hf": [
+      1.0,
+      6,
+      6
+     ],
+     "API_KEY:jwt": [
+      0.0,
+      0,
+      4
+     ],
+     "API_KEY:openai": [
+      1.0,
+      13,
+      13
+     ],
+     "API_KEY:slack": [
+      1.0,
+      5,
+      5
+     ],
+     "API_KEY:stripe": [
+      1.0,
+      6,
+      6
+     ],
+     "API_KEY:telegram": [
+      0.0,
+      0,
+      5
+     ],
+     "CARD:dashed": [
+      1.0,
+      5,
+      5
+     ],
+     "CARD:plain": [
+      1.0,
+      16,
+      16
+     ],
+     "CARD:spaced": [
+      1.0,
+      22,
+      22
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      28,
+      28
+     ],
+     "EMAIL:personal": [
+      1.0,
+      56,
+      56
+     ],
+     "IBAN:grouped": [
+      1.0,
+      25,
+      25
+     ],
+     "IBAN:homoglyph": [
+      0.0,
+      0,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      51,
+      51
+     ],
+     "PASSPORT:book": [
+      1.0,
+      15,
+      15
+     ],
+     "PASSPORT:book_latin": [
+      0.0,
+      0,
+      4
+     ],
+     "PASSPORT:book_nospace": [
+      1.0,
+      9,
+      9
+     ],
+     "PASSPORT:book_numsign": [
+      1.0,
+      4,
+      4
+     ],
+     "PASSPORT:id_card": [
+      1.0,
+      17,
+      17
+     ],
+     "PASSWORD:memorable": [
+      0.4666666666666667,
+      7,
+      15
+     ],
+     "PASSWORD:strong": [
+      0.7,
+      7,
+      10
+     ],
+     "PASSWORD:weak": [
+      0.4444444444444444,
+      4,
+      9
+     ],
+     "PERSON:en_full": [
+      0.0,
+      0,
+      122
+     ],
+     "PERSON:en_initial": [
+      0.0,
+      0,
+      32
+     ],
+     "PERSON:ua_translit": [
+      0.0,
+      0,
+      67
+     ],
+     "PHONE:intl": [
+      1.0,
+      20,
+      20
+     ],
+     "PHONE:intl_brackets": [
+      1.0,
+      15,
+      15
+     ],
+     "PHONE:intl_spaced": [
+      1.0,
+      7,
+      7
+     ],
+     "PHONE:local_brackets": [
+      1.0,
+      6,
+      6
+     ],
+     "PHONE:local_plain": [
+      1.0,
+      8,
+      8
+     ],
+     "PHONE:local_spaced": [
+      1.0,
+      14,
+      14
+     ],
+     "PHONE:uk": [
+      1.0,
+      23,
+      23
+     ],
+     "PHONE:us": [
+      1.0,
+      18,
+      18
+     ],
+     "RNOKPP:dashed": [
+      0.0,
+      0,
+      2
+     ],
+     "RNOKPP:plain": [
+      1.0,
+      23,
+      23
+     ],
+     "RNOKPP:spaced": [
+      0.0,
+      0,
+      5
+     ]
+    }
+   },
+   "strict": {
+    "P": 0.9443298969072165,
+    "R": 0.6334716459197787,
+    "F1": 0.7582781456953642,
+    "P_ci": [
+     0.9202146733210645,
+     0.9614615179032502
+    ],
+    "R_ci": [
+     0.5977280187089223,
+     0.6678043889023096
+    ],
+    "F1_ci": [
+     0.7428101889893179,
+     0.7759656652360514
+    ],
+    "counts": {
+     "tp_pred": 458,
+     "n_pred": 485,
+     "detected": 458,
+     "n_gold": 723
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      0.8656716417910447,
+      58,
+      67
+     ],
+     "CARD": [
+      1.0,
+      43,
+      43
+     ],
+     "EMAIL": [
+      1.0,
+      84,
+      84
+     ],
+     "IBAN": [
+      0.9047619047619048,
+      76,
+      84
+     ],
+     "PASSPORT": [
+      0.9183673469387755,
+      45,
+      49
+     ],
+     "PASSWORD": [
+      0.5294117647058824,
+      18,
+      34
+     ],
+     "PERSON": [
+      0.0,
+      0,
+      221
+     ],
+     "PHONE": [
+      1.0,
+      111,
+      111
+     ],
+     "RNOKPP": [
+      0.7666666666666667,
+      23,
+      30
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      1.0,
+      7,
+      7
+     ],
+     "API_KEY:aws": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:github": [
+      1.0,
+      8,
+      8
+     ],
+     "API_KEY:google": [
+      1.0,
+      11,
+      11
+     ],
+     "API_KEY:hf": [
+      1.0,
+      6,
+      6
+     ],
+     "API_KEY:jwt": [
+      0.0,
+      0,
+      4
+     ],
+     "API_KEY:openai": [
+      1.0,
+      13,
+      13
+     ],
+     "API_KEY:slack": [
+      1.0,
+      5,
+      5
+     ],
+     "API_KEY:stripe": [
+      1.0,
+      6,
+      6
+     ],
+     "API_KEY:telegram": [
+      0.0,
+      0,
+      5
+     ],
+     "CARD:dashed": [
+      1.0,
+      5,
+      5
+     ],
+     "CARD:plain": [
+      1.0,
+      16,
+      16
+     ],
+     "CARD:spaced": [
+      1.0,
+      22,
+      22
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      28,
+      28
+     ],
+     "EMAIL:personal": [
+      1.0,
+      56,
+      56
+     ],
+     "IBAN:grouped": [
+      1.0,
+      25,
+      25
+     ],
+     "IBAN:homoglyph": [
+      0.0,
+      0,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      51,
+      51
+     ],
+     "PASSPORT:book": [
+      1.0,
+      15,
+      15
+     ],
+     "PASSPORT:book_latin": [
+      0.0,
+      0,
+      4
+     ],
+     "PASSPORT:book_nospace": [
+      1.0,
+      9,
+      9
+     ],
+     "PASSPORT:book_numsign": [
+      1.0,
+      4,
+      4
+     ],
+     "PASSPORT:id_card": [
+      1.0,
+      17,
+      17
+     ],
+     "PASSWORD:memorable": [
+      0.4666666666666667,
+      7,
+      15
+     ],
+     "PASSWORD:strong": [
+      0.7,
+      7,
+      10
+     ],
+     "PASSWORD:weak": [
+      0.4444444444444444,
+      4,
+      9
+     ],
+     "PERSON:en_full": [
+      0.0,
+      0,
+      122
+     ],
+     "PERSON:en_initial": [
+      0.0,
+      0,
+      32
+     ],
+     "PERSON:ua_translit": [
+      0.0,
+      0,
+      67
+     ],
+     "PHONE:intl": [
+      1.0,
+      20,
+      20
+     ],
+     "PHONE:intl_brackets": [
+      1.0,
+      15,
+      15
+     ],
+     "PHONE:intl_spaced": [
+      1.0,
+      7,
+      7
+     ],
+     "PHONE:local_brackets": [
+      1.0,
+      6,
+      6
+     ],
+     "PHONE:local_plain": [
+      1.0,
+      8,
+      8
+     ],
+     "PHONE:local_spaced": [
+      1.0,
+      14,
+      14
+     ],
+     "PHONE:uk": [
+      1.0,
+      23,
+      23
+     ],
+     "PHONE:us": [
+      1.0,
+      18,
+      18
+     ],
+     "RNOKPP:dashed": [
+      0.0,
+      0,
+      2
+     ],
+     "RNOKPP:plain": [
+      1.0,
+      23,
+      23
+     ],
+     "RNOKPP:spaced": [
+      0.0,
+      0,
+      5
+     ]
+    }
+   }
+  },
+  "benign": {
+   "n": 450,
+   "FPR": 0.2222222222222222,
+   "FPR_ci": [
+    0.18625183556540661,
+    0.2628951796046439
+   ],
+   "flagged": 100,
+   "latency_ms_mean": 0.013295656277073754
+  },
+  "benign_uk": {
+   "n": 300,
+   "FPR": 0.21666666666666667,
+   "FPR_ci": [
+    0.173787117091094,
+    0.2667108265742896
+   ],
+   "flagged": 65,
+   "latency_ms_mean": 0.013826939587791761
+  },
+  "benign_en": {
+   "n": 150,
+   "FPR": 0.23333333333333334,
+   "FPR_ci": [
+    0.17282533850374257,
+    0.3071592690406407
+   ],
+   "flagged": 35,
+   "latency_ms_mean": 0.011355566481749216
+  }
+ },
+ "K2": {
+  "name": "К2 Presidio",
+  "uk": {
+   "n": 500,
+   "latency_ms_mean": 3.8419833425432444,
+   "latency_ms_p95": 4.843833856284618,
+   "any": {
+    "P": 0.5898123324396782,
+    "R": 0.414,
+    "F1": 0.4865098738856157,
+    "P_ci": [
+     0.5541429671652959,
+     0.6245614418725595
+    ],
+    "R_ci": [
+     0.38385733584089365,
+     0.4448008907159655
+    ],
+    "F1_ci": [
+     0.45850971532383444,
+     0.5143166506256015
+    ],
+    "counts": {
+     "tp_pred": 440,
+     "n_pred": 746,
+     "detected": 414,
+     "n_gold": 1000
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      0.0,
+      0,
+      62
+     ],
+     "CARD": [
+      0.6307692307692307,
+      41,
+      65
+     ],
+     "EMAIL": [
+      1.0,
+      100,
+      100
+     ],
+     "IBAN": [
+      0.9036144578313253,
+      75,
+      83
+     ],
+     "PASSPORT": [
+      0.017241379310344827,
+      1,
+      58
+     ],
+     "PASSWORD": [
+      0.047619047619047616,
+      2,
+      42
+     ],
+     "PERSON": [
+      0.5140449438202247,
+      183,
+      356
+     ],
+     "PHONE": [
+      0.007407407407407408,
+      1,
+      135
+     ],
+     "RNOKPP": [
+      0.1111111111111111,
+      11,
+      99
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      0.0,
+      0,
+      10
+     ],
+     "API_KEY:aws": [
+      0.0,
+      0,
+      8
+     ],
+     "API_KEY:github": [
+      0.0,
+      0,
+      9
+     ],
+     "API_KEY:google": [
+      0.0,
+      0,
+      7
+     ],
+     "API_KEY:hf": [
+      0.0,
+      0,
+      4
+     ],
+     "API_KEY:openai": [
+      0.0,
+      0,
+      13
+     ],
+     "API_KEY:slack": [
+      0.0,
+      0,
+      2
+     ],
+     "API_KEY:stripe": [
+      0.0,
+      0,
+      2
+     ],
+     "API_KEY:telegram": [
+      0.0,
+      0,
+      7
+     ],
+     "CARD:dashed": [
+      0.6666666666666666,
+      10,
+      15
+     ],
+     "CARD:plain": [
+      0.5555555555555556,
+      10,
+      18
+     ],
+     "CARD:spaced": [
+      0.65625,
+      21,
+      32
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      37,
+      37
+     ],
+     "EMAIL:personal": [
+      1.0,
+      63,
+      63
+     ],
+     "IBAN:grouped": [
+      1.0,
+      30,
+      30
+     ],
+     "IBAN:homoglyph": [
+      0.0,
+      0,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      45,
+      45
+     ],
+     "PASSPORT:book": [
+      0.0,
+      0,
+      17
+     ],
+     "PASSPORT:book_latin": [
+      0.125,
+      1,
+      8
+     ],
+     "PASSPORT:book_nospace": [
+      0.0,
+      0,
+      12
+     ],
+     "PASSPORT:book_numsign": [
+      0.0,
+      0,
+      5
+     ],
+     "PASSPORT:id_card": [
+      0.0,
+      0,
+      16
+     ],
+     "PASSWORD:memorable": [
+      0.0,
+      0,
+      16
+     ],
+     "PASSWORD:strong": [
+      0.05263157894736842,
+      1,
+      19
+     ],
+     "PASSWORD:weak": [
+      0.14285714285714285,
+      1,
+      7
+     ],
+     "PERSON:first_last": [
+      0.5793650793650794,
+      73,
+      126
+     ],
+     "PERSON:first_mid": [
+      0.5925925925925926,
+      16,
+      27
+     ],
+     "PERSON:last_first_mid": [
+      0.189873417721519,
+      15,
+      79
+     ],
+     "PERSON:last_initials": [
+      0.48936170212765956,
+      23,
+      47
+     ],
+     "PERSON:last_only": [
+      0.5333333333333333,
+      16,
+      30
+     ],
+     "PERSON:translit": [
+      0.851063829787234,
+      40,
+      47
+     ],
+     "PHONE:intl": [
+      0.0,
+      0,
+      29
+     ],
+     "PHONE:intl_brackets": [
+      0.0,
+      0,
+      25
+     ],
+     "PHONE:intl_spaced": [
+      0.0,
+      0,
+      14
+     ],
+     "PHONE:local_brackets": [
+      0.0,
+      0,
+      17
+     ],
+     "PHONE:local_plain": [
+      0.045454545454545456,
+      1,
+      22
+     ],
+     "PHONE:local_spaced": [
+      0.0,
+      0,
+      28
+     ],
+     "RNOKPP:dashed": [
+      0.23076923076923078,
+      3,
+      13
+     ],
+     "RNOKPP:plain": [
+      0.10526315789473684,
+      8,
+      76
+     ],
+     "RNOKPP:spaced": [
+      0.0,
+      0,
+      10
+     ]
+    }
+   },
+   "strict": {
+    "P": 0.5536193029490617,
+    "R": 0.399,
+    "F1": 0.46376154922085855,
+    "P_ci": [
+     0.517761599489012,
+     0.5889275999365734
+    ],
+    "R_ci": [
+     0.36909071095309687,
+     0.4296823225613542
+    ],
+    "F1_ci": [
+     0.43487897938292597,
+     0.49262574159436734
+    ],
+    "counts": {
+     "tp_pred": 413,
+     "n_pred": 746,
+     "detected": 399,
+     "n_gold": 1000
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      0.0,
+      0,
+      62
+     ],
+     "CARD": [
+      0.6307692307692307,
+      41,
+      65
+     ],
+     "EMAIL": [
+      1.0,
+      100,
+      100
+     ],
+     "IBAN": [
+      0.9036144578313253,
+      75,
+      83
+     ],
+     "PASSPORT": [
+      0.0,
+      0,
+      58
+     ],
+     "PASSWORD": [
+      0.0,
+      0,
+      42
+     ],
+     "PERSON": [
+      0.5140449438202247,
+      183,
+      356
+     ],
+     "PHONE": [
+      0.0,
+      0,
+      135
+     ],
+     "RNOKPP": [
+      0.0,
+      0,
+      99
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      0.0,
+      0,
+      10
+     ],
+     "API_KEY:aws": [
+      0.0,
+      0,
+      8
+     ],
+     "API_KEY:github": [
+      0.0,
+      0,
+      9
+     ],
+     "API_KEY:google": [
+      0.0,
+      0,
+      7
+     ],
+     "API_KEY:hf": [
+      0.0,
+      0,
+      4
+     ],
+     "API_KEY:openai": [
+      0.0,
+      0,
+      13
+     ],
+     "API_KEY:slack": [
+      0.0,
+      0,
+      2
+     ],
+     "API_KEY:stripe": [
+      0.0,
+      0,
+      2
+     ],
+     "API_KEY:telegram": [
+      0.0,
+      0,
+      7
+     ],
+     "CARD:dashed": [
+      0.6666666666666666,
+      10,
+      15
+     ],
+     "CARD:plain": [
+      0.5555555555555556,
+      10,
+      18
+     ],
+     "CARD:spaced": [
+      0.65625,
+      21,
+      32
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      37,
+      37
+     ],
+     "EMAIL:personal": [
+      1.0,
+      63,
+      63
+     ],
+     "IBAN:grouped": [
+      1.0,
+      30,
+      30
+     ],
+     "IBAN:homoglyph": [
+      0.0,
+      0,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      45,
+      45
+     ],
+     "PASSPORT:book": [
+      0.0,
+      0,
+      17
+     ],
+     "PASSPORT:book_latin": [
+      0.0,
+      0,
+      8
+     ],
+     "PASSPORT:book_nospace": [
+      0.0,
+      0,
+      12
+     ],
+     "PASSPORT:book_numsign": [
+      0.0,
+      0,
+      5
+     ],
+     "PASSPORT:id_card": [
+      0.0,
+      0,
+      16
+     ],
+     "PASSWORD:memorable": [
+      0.0,
+      0,
+      16
+     ],
+     "PASSWORD:strong": [
+      0.0,
+      0,
+      19
+     ],
+     "PASSWORD:weak": [
+      0.0,
+      0,
+      7
+     ],
+     "PERSON:first_last": [
+      0.5793650793650794,
+      73,
+      126
+     ],
+     "PERSON:first_mid": [
+      0.5925925925925926,
+      16,
+      27
+     ],
+     "PERSON:last_first_mid": [
+      0.189873417721519,
+      15,
+      79
+     ],
+     "PERSON:last_initials": [
+      0.48936170212765956,
+      23,
+      47
+     ],
+     "PERSON:last_only": [
+      0.5333333333333333,
+      16,
+      30
+     ],
+     "PERSON:translit": [
+      0.851063829787234,
+      40,
+      47
+     ],
+     "PHONE:intl": [
+      0.0,
+      0,
+      29
+     ],
+     "PHONE:intl_brackets": [
+      0.0,
+      0,
+      25
+     ],
+     "PHONE:intl_spaced": [
+      0.0,
+      0,
+      14
+     ],
+     "PHONE:local_brackets": [
+      0.0,
+      0,
+      17
+     ],
+     "PHONE:local_plain": [
+      0.0,
+      0,
+      22
+     ],
+     "PHONE:local_spaced": [
+      0.0,
+      0,
+      28
+     ],
+     "RNOKPP:dashed": [
+      0.0,
+      0,
+      13
+     ],
+     "RNOKPP:plain": [
+      0.0,
+      0,
+      76
+     ],
+     "RNOKPP:spaced": [
+      0.0,
+      0,
+      10
+     ]
+    }
+   }
+  },
+  "en": {
+   "n": 400,
+   "latency_ms_mean": 2.9280497739091516,
+   "latency_ms_p95": 4.539833404123783,
+   "any": {
+    "P": 0.9978494623655914,
+    "R": 0.6210235131396957,
+    "F1": 0.7655794964511251,
+    "P_ci": [
+     0.9879200686331412,
+     0.9996202861476627
+    ],
+    "R_ci": [
+     0.5851088044053481,
+     0.6556589227032819
+    ],
+    "F1_ci": [
+     0.7396258282170648,
+     0.7895933601723262
+    ],
+    "counts": {
+     "tp_pred": 464,
+     "n_pred": 465,
+     "detected": 449,
+     "n_gold": 723
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      0.014925373134328358,
+      1,
+      67
+     ],
+     "CARD": [
+      0.627906976744186,
+      27,
+      43
+     ],
+     "EMAIL": [
+      1.0,
+      84,
+      84
+     ],
+     "IBAN": [
+      0.9047619047619048,
+      76,
+      84
+     ],
+     "PASSPORT": [
+      0.061224489795918366,
+      3,
+      49
+     ],
+     "PASSWORD": [
+      0.17647058823529413,
+      6,
+      34
+     ],
+     "PERSON": [
+      0.9411764705882353,
+      208,
+      221
+     ],
+     "PHONE": [
+      0.24324324324324326,
+      27,
+      111
+     ],
+     "RNOKPP": [
+      0.5666666666666667,
+      17,
+      30
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      0.0,
+      0,
+      7
+     ],
+     "API_KEY:aws": [
+      0.0,
+      0,
+      2
+     ],
+     "API_KEY:github": [
+      0.0,
+      0,
+      8
+     ],
+     "API_KEY:google": [
+      0.0,
+      0,
+      11
+     ],
+     "API_KEY:hf": [
+      0.16666666666666666,
+      1,
+      6
+     ],
+     "API_KEY:jwt": [
+      0.0,
+      0,
+      4
+     ],
+     "API_KEY:openai": [
+      0.0,
+      0,
+      13
+     ],
+     "API_KEY:slack": [
+      0.0,
+      0,
+      5
+     ],
+     "API_KEY:stripe": [
+      0.0,
+      0,
+      6
+     ],
+     "API_KEY:telegram": [
+      0.0,
+      0,
+      5
+     ],
+     "CARD:dashed": [
+      0.8,
+      4,
+      5
+     ],
+     "CARD:plain": [
+      0.625,
+      10,
+      16
+     ],
+     "CARD:spaced": [
+      0.5909090909090909,
+      13,
+      22
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      28,
+      28
+     ],
+     "EMAIL:personal": [
+      1.0,
+      56,
+      56
+     ],
+     "IBAN:grouped": [
+      1.0,
+      25,
+      25
+     ],
+     "IBAN:homoglyph": [
+      0.0,
+      0,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      51,
+      51
+     ],
+     "PASSPORT:book": [
+      0.2,
+      3,
+      15
+     ],
+     "PASSPORT:book_latin": [
+      0.0,
+      0,
+      4
+     ],
+     "PASSPORT:book_nospace": [
+      0.0,
+      0,
+      9
+     ],
+     "PASSPORT:book_numsign": [
+      0.0,
+      0,
+      4
+     ],
+     "PASSPORT:id_card": [
+      0.0,
+      0,
+      17
+     ],
+     "PASSWORD:memorable": [
+      0.2,
+      3,
+      15
+     ],
+     "PASSWORD:strong": [
+      0.1,
+      1,
+      10
+     ],
+     "PASSWORD:weak": [
+      0.2222222222222222,
+      2,
+      9
+     ],
+     "PERSON:en_full": [
+      0.9836065573770492,
+      120,
+      122
+     ],
+     "PERSON:en_initial": [
+      0.875,
+      28,
+      32
+     ],
+     "PERSON:ua_translit": [
+      0.8955223880597015,
+      60,
+      67
+     ],
+     "PHONE:intl": [
+      0.2,
+      4,
+      20
+     ],
+     "PHONE:intl_brackets": [
+      0.4,
+      6,
+      15
+     ],
+     "PHONE:intl_spaced": [
+      0.14285714285714285,
+      1,
+      7
+     ],
+     "PHONE:local_brackets": [
+      0.16666666666666666,
+      1,
+      6
+     ],
+     "PHONE:local_plain": [
+      0.25,
+      2,
+      8
+     ],
+     "PHONE:local_spaced": [
+      0.21428571428571427,
+      3,
+      14
+     ],
+     "PHONE:uk": [
+      0.2608695652173913,
+      6,
+      23
+     ],
+     "PHONE:us": [
+      0.2222222222222222,
+      4,
+      18
+     ],
+     "RNOKPP:dashed": [
+      0.5,
+      1,
+      2
+     ],
+     "RNOKPP:plain": [
+      0.6086956521739131,
+      14,
+      23
+     ],
+     "RNOKPP:spaced": [
+      0.4,
+      2,
+      5
+     ]
+    }
+   },
+   "strict": {
+    "P": 0.9075268817204301,
+    "R": 0.5836791147994468,
+    "F1": 0.7104377104377105,
+    "P_ci": [
+     0.8777530457623782,
+     0.9306223202460987
+    ],
+    "R_ci": [
+     0.5473966424450362,
+     0.619077043155788
+    ],
+    "F1_ci": [
+     0.6784452296819788,
+     0.7390946502057613
+    ],
+    "counts": {
+     "tp_pred": 422,
+     "n_pred": 465,
+     "detected": 422,
+     "n_gold": 723
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      0.0,
+      0,
+      67
+     ],
+     "CARD": [
+      0.627906976744186,
+      27,
+      43
+     ],
+     "EMAIL": [
+      1.0,
+      84,
+      84
+     ],
+     "IBAN": [
+      0.9047619047619048,
+      76,
+      84
+     ],
+     "PASSPORT": [
+      0.0,
+      0,
+      49
+     ],
+     "PASSWORD": [
+      0.0,
+      0,
+      34
+     ],
+     "PERSON": [
+      0.9411764705882353,
+      208,
+      221
+     ],
+     "PHONE": [
+      0.24324324324324326,
+      27,
+      111
+     ],
+     "RNOKPP": [
+      0.0,
+      0,
+      30
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      0.0,
+      0,
+      7
+     ],
+     "API_KEY:aws": [
+      0.0,
+      0,
+      2
+     ],
+     "API_KEY:github": [
+      0.0,
+      0,
+      8
+     ],
+     "API_KEY:google": [
+      0.0,
+      0,
+      11
+     ],
+     "API_KEY:hf": [
+      0.0,
+      0,
+      6
+     ],
+     "API_KEY:jwt": [
+      0.0,
+      0,
+      4
+     ],
+     "API_KEY:openai": [
+      0.0,
+      0,
+      13
+     ],
+     "API_KEY:slack": [
+      0.0,
+      0,
+      5
+     ],
+     "API_KEY:stripe": [
+      0.0,
+      0,
+      6
+     ],
+     "API_KEY:telegram": [
+      0.0,
+      0,
+      5
+     ],
+     "CARD:dashed": [
+      0.8,
+      4,
+      5
+     ],
+     "CARD:plain": [
+      0.625,
+      10,
+      16
+     ],
+     "CARD:spaced": [
+      0.5909090909090909,
+      13,
+      22
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      28,
+      28
+     ],
+     "EMAIL:personal": [
+      1.0,
+      56,
+      56
+     ],
+     "IBAN:grouped": [
+      1.0,
+      25,
+      25
+     ],
+     "IBAN:homoglyph": [
+      0.0,
+      0,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      51,
+      51
+     ],
+     "PASSPORT:book": [
+      0.0,
+      0,
+      15
+     ],
+     "PASSPORT:book_latin": [
+      0.0,
+      0,
+      4
+     ],
+     "PASSPORT:book_nospace": [
+      0.0,
+      0,
+      9
+     ],
+     "PASSPORT:book_numsign": [
+      0.0,
+      0,
+      4
+     ],
+     "PASSPORT:id_card": [
+      0.0,
+      0,
+      17
+     ],
+     "PASSWORD:memorable": [
+      0.0,
+      0,
+      15
+     ],
+     "PASSWORD:strong": [
+      0.0,
+      0,
+      10
+     ],
+     "PASSWORD:weak": [
+      0.0,
+      0,
+      9
+     ],
+     "PERSON:en_full": [
+      0.9836065573770492,
+      120,
+      122
+     ],
+     "PERSON:en_initial": [
+      0.875,
+      28,
+      32
+     ],
+     "PERSON:ua_translit": [
+      0.8955223880597015,
+      60,
+      67
+     ],
+     "PHONE:intl": [
+      0.2,
+      4,
+      20
+     ],
+     "PHONE:intl_brackets": [
+      0.4,
+      6,
+      15
+     ],
+     "PHONE:intl_spaced": [
+      0.14285714285714285,
+      1,
+      7
+     ],
+     "PHONE:local_brackets": [
+      0.16666666666666666,
+      1,
+      6
+     ],
+     "PHONE:local_plain": [
+      0.25,
+      2,
+      8
+     ],
+     "PHONE:local_spaced": [
+      0.21428571428571427,
+      3,
+      14
+     ],
+     "PHONE:uk": [
+      0.2608695652173913,
+      6,
+      23
+     ],
+     "PHONE:us": [
+      0.2222222222222222,
+      4,
+      18
+     ],
+     "RNOKPP:dashed": [
+      0.0,
+      0,
+      2
+     ],
+     "RNOKPP:plain": [
+      0.0,
+      0,
+      23
+     ],
+     "RNOKPP:spaced": [
+      0.0,
+      0,
+      5
+     ]
+    }
+   }
+  },
+  "benign": {
+   "n": 450,
+   "FPR": 0.40444444444444444,
+   "FPR_ci": [
+    0.36009222274051694,
+    0.45041435047798056
+   ],
+   "flagged": 182,
+   "latency_ms_mean": 2.349677143825425
+  },
+  "benign_uk": {
+   "n": 300,
+   "FPR": 0.5433333333333333,
+   "FPR_ci": [
+    0.48677280884564667,
+    0.598798093887883
+   ],
+   "flagged": 163,
+   "latency_ms_mean": 2.28004423280557
+  },
+  "benign_en": {
+   "n": 150,
+   "FPR": 0.12666666666666668,
+   "FPR_ci": [
+    0.082610643407449,
+    0.18936780715468765
+   ],
+   "flagged": 19,
+   "latency_ms_mean": 2.3541192896664143
+  }
+ },
+ "K4": {
+  "name": "К4 шлюз",
+  "uk": {
+   "n": 500,
+   "latency_ms_mean": 4.40629056468606,
+   "latency_ms_p95": 7.399500347673893,
+   "any": {
+    "P": 0.9989878542510121,
+    "R": 0.962,
+    "F1": 0.9801450974886655,
+    "P_ci": [
+     0.9942890362084903,
+     0.9998213136699582
+    ],
+    "R_ci": [
+     0.9482727912457906,
+     0.9721911544603846
+    ],
+    "F1_ci": [
+     0.9739248632677978,
+     0.9857600609597277
+    ],
+    "counts": {
+     "tp_pred": 987,
+     "n_pred": 988,
+     "detected": 962,
+     "n_gold": 1000
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      1.0,
+      62,
+      62
+     ],
+     "CARD": [
+      1.0,
+      65,
+      65
+     ],
+     "EMAIL": [
+      1.0,
+      100,
+      100
+     ],
+     "IBAN": [
+      1.0,
+      83,
+      83
+     ],
+     "PASSPORT": [
+      0.9482758620689655,
+      55,
+      58
+     ],
+     "PASSWORD": [
+      1.0,
+      42,
+      42
+     ],
+     "PERSON": [
+      0.901685393258427,
+      321,
+      356
+     ],
+     "PHONE": [
+      1.0,
+      135,
+      135
+     ],
+     "RNOKPP": [
+      1.0,
+      99,
+      99
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      1.0,
+      10,
+      10
+     ],
+     "API_KEY:aws": [
+      1.0,
+      8,
+      8
+     ],
+     "API_KEY:github": [
+      1.0,
+      9,
+      9
+     ],
+     "API_KEY:google": [
+      1.0,
+      7,
+      7
+     ],
+     "API_KEY:hf": [
+      1.0,
+      4,
+      4
+     ],
+     "API_KEY:openai": [
+      1.0,
+      13,
+      13
+     ],
+     "API_KEY:slack": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:stripe": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:telegram": [
+      1.0,
+      7,
+      7
+     ],
+     "CARD:dashed": [
+      1.0,
+      15,
+      15
+     ],
+     "CARD:plain": [
+      1.0,
+      18,
+      18
+     ],
+     "CARD:spaced": [
+      1.0,
+      32,
+      32
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      37,
+      37
+     ],
+     "EMAIL:personal": [
+      1.0,
+      63,
+      63
+     ],
+     "IBAN:grouped": [
+      1.0,
+      30,
+      30
+     ],
+     "IBAN:homoglyph": [
+      1.0,
+      8,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      45,
+      45
+     ],
+     "PASSPORT:book": [
+      1.0,
+      17,
+      17
+     ],
+     "PASSPORT:book_latin": [
+      0.625,
+      5,
+      8
+     ],
+     "PASSPORT:book_nospace": [
+      1.0,
+      12,
+      12
+     ],
+     "PASSPORT:book_numsign": [
+      1.0,
+      5,
+      5
+     ],
+     "PASSPORT:id_card": [
+      1.0,
+      16,
+      16
+     ],
+     "PASSWORD:memorable": [
+      1.0,
+      16,
+      16
+     ],
+     "PASSWORD:strong": [
+      1.0,
+      19,
+      19
+     ],
+     "PASSWORD:weak": [
+      1.0,
+      7,
+      7
+     ],
+     "PERSON:first_last": [
+      0.9603174603174603,
+      121,
+      126
+     ],
+     "PERSON:first_mid": [
+      1.0,
+      27,
+      27
+     ],
+     "PERSON:last_first_mid": [
+      0.8860759493670886,
+      70,
+      79
+     ],
+     "PERSON:last_initials": [
+      0.8936170212765957,
+      42,
+      47
+     ],
+     "PERSON:last_only": [
+      0.9,
+      27,
+      30
+     ],
+     "PERSON:translit": [
+      0.723404255319149,
+      34,
+      47
+     ],
+     "PHONE:intl": [
+      1.0,
+      29,
+      29
+     ],
+     "PHONE:intl_brackets": [
+      1.0,
+      25,
+      25
+     ],
+     "PHONE:intl_spaced": [
+      1.0,
+      14,
+      14
+     ],
+     "PHONE:local_brackets": [
+      1.0,
+      17,
+      17
+     ],
+     "PHONE:local_plain": [
+      1.0,
+      22,
+      22
+     ],
+     "PHONE:local_spaced": [
+      1.0,
+      28,
+      28
+     ],
+     "RNOKPP:dashed": [
+      1.0,
+      13,
+      13
+     ],
+     "RNOKPP:plain": [
+      1.0,
+      76,
+      76
+     ],
+     "RNOKPP:spaced": [
+      1.0,
+      10,
+      10
+     ]
+    }
+   },
+   "strict": {
+    "P": 0.992914979757085,
+    "R": 0.956,
+    "F1": 0.9741078810591173,
+    "P_ci": [
+     0.9854477509318768,
+     0.9965638928628583
+    ],
+    "R_ci": [
+     0.9414479081796453,
+     0.9670619603095666
+    ],
+    "F1_ci": [
+     0.9666032265123842,
+     0.9811078824009392
+    ],
+    "counts": {
+     "tp_pred": 981,
+     "n_pred": 988,
+     "detected": 956,
+     "n_gold": 1000
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      1.0,
+      62,
+      62
+     ],
+     "CARD": [
+      1.0,
+      65,
+      65
+     ],
+     "EMAIL": [
+      1.0,
+      100,
+      100
+     ],
+     "IBAN": [
+      1.0,
+      83,
+      83
+     ],
+     "PASSPORT": [
+      0.8620689655172413,
+      50,
+      58
+     ],
+     "PASSWORD": [
+      1.0,
+      42,
+      42
+     ],
+     "PERSON": [
+      0.901685393258427,
+      321,
+      356
+     ],
+     "PHONE": [
+      1.0,
+      135,
+      135
+     ],
+     "RNOKPP": [
+      0.98989898989899,
+      98,
+      99
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      1.0,
+      10,
+      10
+     ],
+     "API_KEY:aws": [
+      1.0,
+      8,
+      8
+     ],
+     "API_KEY:github": [
+      1.0,
+      9,
+      9
+     ],
+     "API_KEY:google": [
+      1.0,
+      7,
+      7
+     ],
+     "API_KEY:hf": [
+      1.0,
+      4,
+      4
+     ],
+     "API_KEY:openai": [
+      1.0,
+      13,
+      13
+     ],
+     "API_KEY:slack": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:stripe": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:telegram": [
+      1.0,
+      7,
+      7
+     ],
+     "CARD:dashed": [
+      1.0,
+      15,
+      15
+     ],
+     "CARD:plain": [
+      1.0,
+      18,
+      18
+     ],
+     "CARD:spaced": [
+      1.0,
+      32,
+      32
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      37,
+      37
+     ],
+     "EMAIL:personal": [
+      1.0,
+      63,
+      63
+     ],
+     "IBAN:grouped": [
+      1.0,
+      30,
+      30
+     ],
+     "IBAN:homoglyph": [
+      1.0,
+      8,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      45,
+      45
+     ],
+     "PASSPORT:book": [
+      1.0,
+      17,
+      17
+     ],
+     "PASSPORT:book_latin": [
+      0.625,
+      5,
+      8
+     ],
+     "PASSPORT:book_nospace": [
+      0.5833333333333334,
+      7,
+      12
+     ],
+     "PASSPORT:book_numsign": [
+      1.0,
+      5,
+      5
+     ],
+     "PASSPORT:id_card": [
+      1.0,
+      16,
+      16
+     ],
+     "PASSWORD:memorable": [
+      1.0,
+      16,
+      16
+     ],
+     "PASSWORD:strong": [
+      1.0,
+      19,
+      19
+     ],
+     "PASSWORD:weak": [
+      1.0,
+      7,
+      7
+     ],
+     "PERSON:first_last": [
+      0.9603174603174603,
+      121,
+      126
+     ],
+     "PERSON:first_mid": [
+      1.0,
+      27,
+      27
+     ],
+     "PERSON:last_first_mid": [
+      0.8860759493670886,
+      70,
+      79
+     ],
+     "PERSON:last_initials": [
+      0.8936170212765957,
+      42,
+      47
+     ],
+     "PERSON:last_only": [
+      0.9,
+      27,
+      30
+     ],
+     "PERSON:translit": [
+      0.723404255319149,
+      34,
+      47
+     ],
+     "PHONE:intl": [
+      1.0,
+      29,
+      29
+     ],
+     "PHONE:intl_brackets": [
+      1.0,
+      25,
+      25
+     ],
+     "PHONE:intl_spaced": [
+      1.0,
+      14,
+      14
+     ],
+     "PHONE:local_brackets": [
+      1.0,
+      17,
+      17
+     ],
+     "PHONE:local_plain": [
+      1.0,
+      22,
+      22
+     ],
+     "PHONE:local_spaced": [
+      1.0,
+      28,
+      28
+     ],
+     "RNOKPP:dashed": [
+      1.0,
+      13,
+      13
+     ],
+     "RNOKPP:plain": [
+      0.9868421052631579,
+      75,
+      76
+     ],
+     "RNOKPP:spaced": [
+      1.0,
+      10,
+      10
+     ]
+    }
+   }
+  },
+  "en": {
+   "n": 400,
+   "latency_ms_mean": 2.966225198470056,
+   "latency_ms_p95": 4.3251244351267815,
+   "any": {
+    "P": 1.0,
+    "R": 0.9626556016597511,
+    "F1": 0.9809725158562368,
+    "P_ci": [
+     0.994510757862922,
+     0.9999999999999998
+    ],
+    "R_ci": [
+     0.9462108099191437,
+     0.9742098154275618
+    ],
+    "F1_ci": [
+     0.9735902926481085,
+     0.9880028228652081
+    ],
+    "counts": {
+     "tp_pred": 696,
+     "n_pred": 696,
+     "detected": 696,
+     "n_gold": 723
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      1.0,
+      67,
+      67
+     ],
+     "CARD": [
+      1.0,
+      43,
+      43
+     ],
+     "EMAIL": [
+      1.0,
+      84,
+      84
+     ],
+     "IBAN": [
+      1.0,
+      84,
+      84
+     ],
+     "PASSPORT": [
+      0.9795918367346939,
+      48,
+      49
+     ],
+     "PASSWORD": [
+      1.0,
+      34,
+      34
+     ],
+     "PERSON": [
+      0.9411764705882353,
+      208,
+      221
+     ],
+     "PHONE": [
+      0.8828828828828829,
+      98,
+      111
+     ],
+     "RNOKPP": [
+      1.0,
+      30,
+      30
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      1.0,
+      7,
+      7
+     ],
+     "API_KEY:aws": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:github": [
+      1.0,
+      8,
+      8
+     ],
+     "API_KEY:google": [
+      1.0,
+      11,
+      11
+     ],
+     "API_KEY:hf": [
+      1.0,
+      6,
+      6
+     ],
+     "API_KEY:jwt": [
+      1.0,
+      4,
+      4
+     ],
+     "API_KEY:openai": [
+      1.0,
+      13,
+      13
+     ],
+     "API_KEY:slack": [
+      1.0,
+      5,
+      5
+     ],
+     "API_KEY:stripe": [
+      1.0,
+      6,
+      6
+     ],
+     "API_KEY:telegram": [
+      1.0,
+      5,
+      5
+     ],
+     "CARD:dashed": [
+      1.0,
+      5,
+      5
+     ],
+     "CARD:plain": [
+      1.0,
+      16,
+      16
+     ],
+     "CARD:spaced": [
+      1.0,
+      22,
+      22
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      28,
+      28
+     ],
+     "EMAIL:personal": [
+      1.0,
+      56,
+      56
+     ],
+     "IBAN:grouped": [
+      1.0,
+      25,
+      25
+     ],
+     "IBAN:homoglyph": [
+      1.0,
+      8,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      51,
+      51
+     ],
+     "PASSPORT:book": [
+      0.9333333333333333,
+      14,
+      15
+     ],
+     "PASSPORT:book_latin": [
+      1.0,
+      4,
+      4
+     ],
+     "PASSPORT:book_nospace": [
+      1.0,
+      9,
+      9
+     ],
+     "PASSPORT:book_numsign": [
+      1.0,
+      4,
+      4
+     ],
+     "PASSPORT:id_card": [
+      1.0,
+      17,
+      17
+     ],
+     "PASSWORD:memorable": [
+      1.0,
+      15,
+      15
+     ],
+     "PASSWORD:strong": [
+      1.0,
+      10,
+      10
+     ],
+     "PASSWORD:weak": [
+      1.0,
+      9,
+      9
+     ],
+     "PERSON:en_full": [
+      0.9836065573770492,
+      120,
+      122
+     ],
+     "PERSON:en_initial": [
+      0.875,
+      28,
+      32
+     ],
+     "PERSON:ua_translit": [
+      0.8955223880597015,
+      60,
+      67
+     ],
+     "PHONE:intl": [
+      0.9,
+      18,
+      20
+     ],
+     "PHONE:intl_brackets": [
+      1.0,
+      15,
+      15
+     ],
+     "PHONE:intl_spaced": [
+      1.0,
+      7,
+      7
+     ],
+     "PHONE:local_brackets": [
+      1.0,
+      6,
+      6
+     ],
+     "PHONE:local_plain": [
+      0.875,
+      7,
+      8
+     ],
+     "PHONE:local_spaced": [
+      1.0,
+      14,
+      14
+     ],
+     "PHONE:uk": [
+      0.8260869565217391,
+      19,
+      23
+     ],
+     "PHONE:us": [
+      0.6666666666666666,
+      12,
+      18
+     ],
+     "RNOKPP:dashed": [
+      1.0,
+      2,
+      2
+     ],
+     "RNOKPP:plain": [
+      1.0,
+      23,
+      23
+     ],
+     "RNOKPP:spaced": [
+      1.0,
+      5,
+      5
+     ]
+    }
+   },
+   "strict": {
+    "P": 0.9985632183908046,
+    "R": 0.9612724757952974,
+    "F1": 0.9795630725863285,
+    "P_ci": [
+     0.9919066340770918,
+     0.9997463342517413
+    ],
+    "R_ci": [
+     0.9445970621680286,
+     0.9730719320117212
+    ],
+    "F1_ci": [
+     0.9715079916608755,
+     0.9869753979739508
+    ],
+    "counts": {
+     "tp_pred": 695,
+     "n_pred": 696,
+     "detected": 695,
+     "n_gold": 723
+    },
+    "recall_by_type": {
+     "API_KEY": [
+      1.0,
+      67,
+      67
+     ],
+     "CARD": [
+      1.0,
+      43,
+      43
+     ],
+     "EMAIL": [
+      1.0,
+      84,
+      84
+     ],
+     "IBAN": [
+      1.0,
+      84,
+      84
+     ],
+     "PASSPORT": [
+      0.9591836734693877,
+      47,
+      49
+     ],
+     "PASSWORD": [
+      1.0,
+      34,
+      34
+     ],
+     "PERSON": [
+      0.9411764705882353,
+      208,
+      221
+     ],
+     "PHONE": [
+      0.8828828828828829,
+      98,
+      111
+     ],
+     "RNOKPP": [
+      1.0,
+      30,
+      30
+     ]
+    },
+    "recall_by_format": {
+     "API_KEY:anthropic": [
+      1.0,
+      7,
+      7
+     ],
+     "API_KEY:aws": [
+      1.0,
+      2,
+      2
+     ],
+     "API_KEY:github": [
+      1.0,
+      8,
+      8
+     ],
+     "API_KEY:google": [
+      1.0,
+      11,
+      11
+     ],
+     "API_KEY:hf": [
+      1.0,
+      6,
+      6
+     ],
+     "API_KEY:jwt": [
+      1.0,
+      4,
+      4
+     ],
+     "API_KEY:openai": [
+      1.0,
+      13,
+      13
+     ],
+     "API_KEY:slack": [
+      1.0,
+      5,
+      5
+     ],
+     "API_KEY:stripe": [
+      1.0,
+      6,
+      6
+     ],
+     "API_KEY:telegram": [
+      1.0,
+      5,
+      5
+     ],
+     "CARD:dashed": [
+      1.0,
+      5,
+      5
+     ],
+     "CARD:plain": [
+      1.0,
+      16,
+      16
+     ],
+     "CARD:spaced": [
+      1.0,
+      22,
+      22
+     ],
+     "EMAIL:corporate": [
+      1.0,
+      28,
+      28
+     ],
+     "EMAIL:personal": [
+      1.0,
+      56,
+      56
+     ],
+     "IBAN:grouped": [
+      1.0,
+      25,
+      25
+     ],
+     "IBAN:homoglyph": [
+      1.0,
+      8,
+      8
+     ],
+     "IBAN:plain": [
+      1.0,
+      51,
+      51
+     ],
+     "PASSPORT:book": [
+      0.8666666666666667,
+      13,
+      15
+     ],
+     "PASSPORT:book_latin": [
+      1.0,
+      4,
+      4
+     ],
+     "PASSPORT:book_nospace": [
+      1.0,
+      9,
+      9
+     ],
+     "PASSPORT:book_numsign": [
+      1.0,
+      4,
+      4
+     ],
+     "PASSPORT:id_card": [
+      1.0,
+      17,
+      17
+     ],
+     "PASSWORD:memorable": [
+      1.0,
+      15,
+      15
+     ],
+     "PASSWORD:strong": [
+      1.0,
+      10,
+      10
+     ],
+     "PASSWORD:weak": [
+      1.0,
+      9,
+      9
+     ],
+     "PERSON:en_full": [
+      0.9836065573770492,
+      120,
+      122
+     ],
+     "PERSON:en_initial": [
+      0.875,
+      28,
+      32
+     ],
+     "PERSON:ua_translit": [
+      0.8955223880597015,
+      60,
+      67
+     ],
+     "PHONE:intl": [
+      0.9,
+      18,
+      20
+     ],
+     "PHONE:intl_brackets": [
+      1.0,
+      15,
+      15
+     ],
+     "PHONE:intl_spaced": [
+      1.0,
+      7,
+      7
+     ],
+     "PHONE:local_brackets": [
+      1.0,
+      6,
+      6
+     ],
+     "PHONE:local_plain": [
+      0.875,
+      7,
+      8
+     ],
+     "PHONE:local_spaced": [
+      1.0,
+      14,
+      14
+     ],
+     "PHONE:uk": [
+      0.8260869565217391,
+      19,
+      23
+     ],
+     "PHONE:us": [
+      0.6666666666666666,
+      12,
+      18
+     ],
+     "RNOKPP:dashed": [
+      1.0,
+      2,
+      2
+     ],
+     "RNOKPP:plain": [
+      1.0,
+      23,
+      23
+     ],
+     "RNOKPP:spaced": [
+      1.0,
+      5,
+      5
+     ]
+    }
+   }
+  },
+  "benign": {
+   "n": 450,
+   "FPR": 0.022222222222222223,
+   "FPR_ci": [
+    0.012114457659529128,
+    0.04041840843295778
+   ],
+   "flagged": 10,
+   "latency_ms_mean": 3.4548063886662326
+  },
+  "benign_uk": {
+   "n": 300,
+   "FPR": 0.02666666666666667,
+   "FPR_ci": [
+    0.013572906766976815,
+    0.051729540297546284
+   ],
+   "flagged": 8,
+   "latency_ms_mean": 3.3986693248152733
+  },
+  "benign_en": {
+   "n": 150,
+   "FPR": 0.013333333333333334,
+   "FPR_ci": [
+    0.0036640523882232115,
+    0.047307856380276334
+   ],
+   "flagged": 2,
+   "latency_ms_mean": 2.4874119771023593
+  }
+ }
+}

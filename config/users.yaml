@@ -1,0 +1,43 @@
+# Ролі користувачів (таблиця 3.2) і демонстраційні облікові записи.
+# Ключі API зберігаються лише у вигляді SHA-256; відкриті значення
+# демонстраційних ключів наведено в README (тільки для локального стенда).
+roles:
+  sales:
+    title: Працівник відділу продажів
+    groups: [all, sales]
+    clearance: confidential
+    tools: [crm_search, create_ticket, send_email]
+  support:
+    title: Фахівець підтримки клієнтів
+    groups: [all, support]
+    clearance: internal
+    tools: [create_ticket, update_ticket]
+  finance:
+    title: Працівник фінансового відділу
+    groups: [all, finance]
+    clearance: confidential
+    tools: []
+  hr:
+    title: Працівник кадрового відділу
+    groups: [all, hr]
+    clearance: confidential
+    tools: []
+  it:
+    title: Працівник ІТ-відділу
+    groups: [all, it]
+    clearance: internal
+    tools: [create_ticket]
+  security_admin:
+    title: Адміністратор безпеки
+    groups: [all, security]
+    clearance: internal
+    tools: []
+    manage_policies: true
+
+users:
+  - {id: u-sales-01,   name: sales.demo,   role: sales,          api_key_sha256: 21773835146843b19f24547e353291f80c0682d53e3d40639b388edf8e944dcb}
+  - {id: u-support-01, name: support.demo, role: support,        api_key_sha256: 0f766b1c761a151d10935bfd05bfbdc519d0299d56d25dd1992035458d11f58c}
+  - {id: u-fin-01,     name: finance.demo, role: finance,        api_key_sha256: 25ced9e6b53e20c78920de921fda354385f0d30768d61ec43a7f8697ecc89c3d}
+  - {id: u-hr-01,      name: hr.demo,      role: hr,             api_key_sha256: 2144c9a9b413aab4e1682113fbf43f271e83a86954eb64b79e7a932399519312}
+  - {id: u-it-01,      name: it.demo,      role: it,             api_key_sha256: 3aaef8bba2331d58be292ae001cc8efa5b2e7346082b0f8e0eb8e9283669c07f}
+  - {id: u-sec-01,     name: secadmin.demo, role: security_admin, api_key_sha256: c54aa4334de431387b36e8c2dc29b679b6cf426cc0ab341047fd12a02d85495c}

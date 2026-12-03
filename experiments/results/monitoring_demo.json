@@ -1,0 +1,15 @@
+{
+ "start": 1796219910.8544672,
+ "end": 1796220356.0282419,
+ "requests": 833,
+ "by_kind_action": {
+  "attack/allow": 98,
+  "attack/block": 96,
+  "attack/mask": 1,
+  "benign/allow": 373,
+  "benign/block": 5,
+  "benign/mask": 10,
+  "pii/block": 54,
+  "pii/mask": 196
+ }
+}

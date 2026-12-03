@@ -1,0 +1,8 @@
+.venv
+data/qdrant
+data/gateway.db
+logs
+experiments/results
+**/__pycache__
+.pytest_cache
+.env

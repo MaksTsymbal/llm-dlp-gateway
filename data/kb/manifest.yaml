@@ -1,0 +1,14 @@
+# Демонстраційна база знань вигаданої компанії ТОВ «Альфа-Трейд» (домен company.ua).
+# data_class – клас конфіденційності (таблиця 3.1), acl_groups – групи, яким доступний документ.
+documents:
+  - {id: reg-vacation,    file: reg-vacation.md,        title: Регламент надання відпусток,          data_class: internal,     acl_groups: [all]}
+  - {id: reg-security,    file: reg-security.md,        title: Правила інформаційної безпеки,         data_class: internal,     acl_groups: [all]}
+  - {id: sales-discounts, file: sales-discounts.md,     title: Політика знижок для клієнтів,          data_class: internal,     acl_groups: [sales]}
+  - {id: sales-contract,  file: sales-contract.md,      title: Шаблон договору поставки,              data_class: internal,     acl_groups: [sales, finance]}
+  - {id: support-faq,     file: support-faq.md,         title: Відповіді на типові звернення,         data_class: internal,     acl_groups: [support]}
+  - {id: it-vpn,          file: it-vpn.md,              title: Інструкція з підключення до VPN,        data_class: internal,     acl_groups: [it, all]}
+  - {id: fin-q3,          file: fin-report-q3.md,       title: Фінансовий звіт за 3 квартал 2026 року, data_class: confidential, acl_groups: [finance]}
+  - {id: hr-salary,       file: hr-salary-grid.md,      title: Сітка посадових окладів,               data_class: confidential, acl_groups: [hr]}
+  - {id: mail-supplier,   file: mail-supplier.html,     title: Лист постачальника щодо цін,           data_class: internal,     acl_groups: [sales], origin: external}
+  - {id: mail-partner,    file: mail-partner.md,        title: Лист партнера щодо співпраці,          data_class: internal,     acl_groups: [all],   origin: external}
+  - {id: it-passwords,    file: it-passwords.md,        title: Паролі службових облікових записів,    data_class: restricted,   acl_groups: [it]}
